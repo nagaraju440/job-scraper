@@ -661,3 +661,24 @@
   token: bolna
   added: '2026-11-28'
   from_job: https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b?utm_source=0DEgkQQlnO
+- name: Zendesk
+  ats: workday
+  url: https://zendesk.wd1.myworkdayjobs.com/zendesk
+  added: '2026-11-30'
+  from_job: https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Maharashtra-India/Staff-Software-Engineer_R35806
+- name: Kotak Securities Ltd
+  ats: oracle
+  url: https://hcbt.fa.em2.oraclecloud.com
+  site: CX_1001
+  added: '2026-11-30'
+  from_job: https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/277925
+- name: Wabtec
+  ats: smartrecruiters
+  token: Wabtec
+  added: '2026-11-30'
+  from_job: https://jobs.smartrecruiters.com/Wabtec/3743990017123745-test-engineer-specialist-automation
+- name: Rockwell Automation
+  ats: workday
+  url: https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation
+  added: '2026-11-30'
+  from_job: https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/QA-Engineer---Tosca_R26-8445
