@@ -718,3 +718,29 @@
   site: CX
   added: '2026-12-01'
   from_job: https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions/preview/20175
+- name: S&P Global
+  ats: workday
+  url: https://spgi.wd5.myworkdayjobs.com/SPGI_Careers
+  added: '2026-12-02'
+  from_job: https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Hyderabad-Telangana/Lead-Software-Engineer---AI-Platform-Engineering_332717-2
+- name: Medtronic
+  ats: workday
+  url: https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
+  added: '2026-12-02'
+  from_job: https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Principal-AI-Data-Science-Engineer--Full-Stack-AI-Tech-_R83038-1
+- name: Sinch
+  ats: oracle
+  url: https://iaings.fa.ocs.oraclecloud.com
+  site: CX_1
+  added: '2026-12-02'
+  from_job: https://iaings.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/1526
+- name: SS&C
+  ats: workday
+  url: https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies
+  added: '2026-12-02'
+  from_job: https://ssctech.wd1.myworkdayjobs.com/en-US/SSCTechnologies/job/Hyderabad-India/Lead-Software-Engineer---Generative-AI---Data-Platform_R47684
+- name: Epiq
+  ats: workday
+  url: https://epiqsystems.wd503.myworkdayjobs.com/Epiq_Careers
+  added: '2026-12-02'
+  from_job: https://epiqsystems.wd503.myworkdayjobs.com/en-US/Epiq_Careers/job/IND-Hyderabad-Sohini-Tech-Park-3rd-Floor-Financial-District/Lead-QA-Analyst_R0035450
