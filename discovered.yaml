@@ -744,3 +744,49 @@
   url: https://epiqsystems.wd503.myworkdayjobs.com/Epiq_Careers
   added: '2026-12-02'
   from_job: https://epiqsystems.wd503.myworkdayjobs.com/en-US/Epiq_Careers/job/IND-Hyderabad-Sohini-Tech-Park-3rd-Floor-Financial-District/Lead-QA-Analyst_R0035450
+- name: Aristocrat
+  ats: workday
+  url: https://aristocrat.wd3.myworkdayjobs.com/AristocratExternalCareersSite
+  added: '2026-12-03'
+  from_job: https://aristocrat.wd3.myworkdayjobs.com/en-GB/AristocratExternalCareersSite/job/{VARJOBLINK}}?locationCountry=c4f78be1a8f14da0ab49ce1162348a5e
+- name: Nationwide Insurance
+  ats: workday
+  url: https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India
+  added: '2026-12-03'
+  from_job: https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Manager-Software-Engineer_101615
+- name: Provenir, Inc.
+  ats: ashby
+  token: ProvenirInc
+  added: '2026-12-03'
+  from_job: https://jobs.ashbyhq.com/ProvenirInc/7704b944-201b-4f12-95b8-6171851927c4?utm_source=PX0Wbg4OJN
+- name: Weekday
+  ats: lever
+  token: weekdayworks
+  added: '2026-12-03'
+  from_job: https://jobs.lever.co/weekdayworks/b3e08e78-148a-4606-bffa-7ccdc8f03edd?lever-source=Indeed
+- name: Emerson
+  ats: oracle
+  url: https://hdjq.fa.us2.oraclecloud.com
+  site: CX_1
+  added: '2026-12-03'
+  from_job: https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26014858?utm_medium=jobboard&utm_source=indeed
+- name: Tvh India Private Ltd
+  ats: workday
+  url: https://tvh.wd3.myworkdayjobs.com/JobsatTVH
+  added: '2026-12-03'
+  from_job: https://tvh.wd3.myworkdayjobs.com/JobsatTVH/job/Pune/Software-Engineer---Frontend_JR107336
+- name: Ansira
+  ats: workday
+  url: https://ansira.wd1.myworkdayjobs.com/Ansira_Careers
+  added: '2026-12-03'
+  from_job: https://ansira.wd1.myworkdayjobs.com/Ansira_Careers/job/India-Bengaluru/Lead-Engineer-QA_R1129
+- name: Syneos Health
+  ats: workday
+  url: https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site
+  added: '2026-12-03'
+  from_job: https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/AI-Assessment-Quality-Engineer_25113530
+- name: Tyson Foods Incorporated
+  ats: workday
+  url: https://tysonfoods.wd5.myworkdayjobs.com/TSN
+  added: '2026-12-03'
+  from_job: https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Bangalore-India/Quality-Engineer-I-INT_R0500104
