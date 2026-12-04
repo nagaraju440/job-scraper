@@ -790,3 +790,34 @@
   url: https://tysonfoods.wd5.myworkdayjobs.com/TSN
   added: '2026-12-03'
   from_job: https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Bangalore-India/Quality-Engineer-I-INT_R0500104
+- name: Sabre
+  ats: workday
+  url: https://sabre.wd1.myworkdayjobs.com/SabreJobs
+  added: '2026-12-04'
+  from_job: https://sabre.wd1.myworkdayjobs.com/en-US/SabreJobs/job/Bengaluru-Karnataka-India/Senior-Software-Engineer_JR109059
+- name: BPM
+  ats: lever
+  token: bpmcpa
+  added: '2026-12-04'
+  from_job: https://jobs.lever.co/bpmcpa/381730a8-29f4-4002-baa3-404cef7c0a99?lever-source=Indeed
+- name: NOV
+  ats: oracle
+  url: https://egay.fa.us6.oraclecloud.com
+  site: CX_4001
+  added: '2026-12-04'
+  from_job: https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/requisitions/preview/44440
+- name: Q2ebanking
+  ats: workday
+  url: https://q2ebanking.wd5.myworkdayjobs.com/Q2
+  added: '2026-12-04'
+  from_job: https://q2ebanking.wd5.myworkdayjobs.com/en-US/Q2/job/Bangalore-India/Senior-Staff-Software-Engineer_REQ-13095
+- name: Wisdom AI
+  ats: ashby
+  token: Wisdom-AI
+  added: '2026-12-04'
+  from_job: https://jobs.ashbyhq.com/Wisdom-AI/ad1147d3-2027-4c08-9ee2-15de5c353610?utm_source=re659pal7j
+- name: Concentrix
+  ats: workday
+  url: https://cnx.wd1.myworkdayjobs.com/external_global
+  added: '2026-12-04'
+  from_job: https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Bangalore/SDET_R1786738?source=Indeed
