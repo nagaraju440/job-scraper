@@ -821,3 +821,18 @@
   url: https://cnx.wd1.myworkdayjobs.com/external_global
   added: '2026-12-04'
   from_job: https://cnx.wd1.myworkdayjobs.com/external_global/job/IND-Bangalore/SDET_R1786738?source=Indeed
+- name: JOBBER
+  ats: ashby
+  token: jobber
+  added: '2026-12-05'
+  from_job: https://jobs.ashbyhq.com/jobber/6cd05c86-e58b-4621-b03e-b8de6893f58c?utm_source=Kbg0b96zDY
+- name: Vantiva
+  ats: workday
+  url: https://vantiva.wd103.myworkdayjobs.com/vantiva
+  added: '2026-12-05'
+  from_job: https://vantiva.wd103.myworkdayjobs.com/en-US/vantiva/job/Chennai/Staff-Test-Engineer_JR100630-1
+- name: Calix
+  ats: workday
+  url: https://calix.wd1.myworkdayjobs.com/ExternalInternational
+  added: '2026-12-05'
+  from_job: https://calix.wd1.myworkdayjobs.com/en-US/ExternalInternational/job/Bangalore/Associate-Software-Test-Engineer_R-12004
