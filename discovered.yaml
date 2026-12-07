@@ -836,3 +836,28 @@
   url: https://calix.wd1.myworkdayjobs.com/ExternalInternational
   added: '2026-12-05'
   from_job: https://calix.wd1.myworkdayjobs.com/en-US/ExternalInternational/job/Bangalore/Associate-Software-Test-Engineer_R-12004
+- name: NEC Software Solutions
+  ats: smartrecruiters
+  token: NECSWS
+  added: '2026-12-07'
+  from_job: https://jobs.smartrecruiters.com/NECSWS/744000152890616
+- name: Sutherland
+  ats: smartrecruiters
+  token: Sutherland
+  added: '2026-12-07'
+  from_job: https://jobs.smartrecruiters.com/Sutherland/744000165209855
+- name: Broadridge
+  ats: workday
+  url: https://broadridge.wd5.myworkdayjobs.com/Careers
+  added: '2026-12-07'
+  from_job: https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/Technology-Lead-AI-Full-Stack_JR1087619
+- name: Baxter
+  ats: workday
+  url: https://baxter.wd1.myworkdayjobs.com/baxter
+  added: '2026-12-07'
+  from_job: https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Bangalore-Karnataka/Principal-Engineer--Test-Automation---API-Testing_JR-214623?Country=c4f78be1a8f14da0ab49ce1162348a5e
+- name: Model N
+  ats: lever
+  token: modeln
+  added: '2026-12-07'
+  from_job: https://jobs.lever.co/modeln/eccdab39-2abe-419d-a9bf-3d82f6c5a621?lever-source=Indeed
