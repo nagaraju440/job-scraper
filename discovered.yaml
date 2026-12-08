@@ -861,3 +861,53 @@
   token: modeln
   added: '2026-12-07'
   from_job: https://jobs.lever.co/modeln/eccdab39-2abe-419d-a9bf-3d82f6c5a621?lever-source=Indeed
+- name: Guidewire Software
+  ats: workday
+  url: https://wd5.myworkdaysite.com/recruiting/guidewire/external
+  added: '2026-12-08'
+  from_job: https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/India---Bangalore/Software-Engineer-II---Java-Backend--Agentic-AI_JR_15506-1
+- name: Marmon Holdings
+  ats: workday
+  url: https://marmon.wd501.myworkdayjobs.com/Marmon_Careers
+  added: '2026-12-08'
+  from_job: https://marmon.wd501.myworkdayjobs.com/en-US/Marmon_Careers/job/Karnataka-IN/Senior-Software-Engineer_JR0000047272
+- name: Genesys
+  ats: workday
+  url: https://genesys.wd1.myworkdayjobs.com/Genesys
+  added: '2026-12-08'
+  from_job: https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Virtual-Office-Tamil-Nadu/Senior-Software-Engineer--Nodejs---JavaScript-TypeScript--AWS-_JR112654-1
+- name: World Resources Institute
+  ats: workday
+  url: https://wri.wd501.myworkdayjobs.com/WRI_India
+  added: '2026-12-08'
+  from_job: https://wri.wd501.myworkdayjobs.com/WRI_India/job/Mumbai-India/Senior-Program-Associate---Software-engineer_2026-JR100321
+- name: Houlihan Lokey
+  ats: workday
+  url: https://hl.wd1.myworkdayjobs.com/Corporate
+  added: '2026-12-08'
+  from_job: https://hl.wd1.myworkdayjobs.com/en-US/Corporate/job/Gurugram-India/AI-Systems-and-Full-Stack-Platform-Engineer_R3784
+- name: Brady Corporation
+  ats: smartrecruiters
+  token: BradyCorporation3
+  added: '2026-12-08'
+  from_job: https://jobs.smartrecruiters.com/BradyCorporation3/3743990017299086-software-engineer-ii
+- name: Netsmart Technologies
+  ats: workday
+  url: https://ntst.wd1.myworkdayjobs.com/Careers
+  added: '2026-12-08'
+  from_job: https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru-India/QA-Automation-Engineer_R016039
+- name: NETomi
+  ats: lever
+  token: netomi
+  added: '2026-12-08'
+  from_job: https://jobs.lever.co/netomi/fafd6f57-0ea3-462f-a1a8-50eb5e100ea5?lever-source=Indeed
+- name: Smiths Group
+  ats: smartrecruiters
+  token: SmithsGroup2
+  added: '2026-12-08'
+  from_job: https://jobs.smartrecruiters.com/SmithsGroup2/744000165979589-software-test-engineer
+- name: Fractal Analytics
+  ats: workday
+  url: https://fractal.wd1.myworkdayjobs.com/Careers
+  added: '2026-12-08'
+  from_job: https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru/Gen-AI-QA---Automation-Testing--Senior-Engineer---Engineer-_SR-48914
