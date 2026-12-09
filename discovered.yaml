@@ -911,3 +911,29 @@
   url: https://fractal.wd1.myworkdayjobs.com/Careers
   added: '2026-12-08'
   from_job: https://fractal.wd1.myworkdayjobs.com/en-US/Careers/job/Bengaluru/Gen-AI-QA---Automation-Testing--Senior-Engineer---Engineer-_SR-48914
+- name: Accendra Health
+  ats: workday
+  url: https://accendra.wd504.myworkdayjobs.com/AccendraCareers
+  added: '2026-12-09'
+  from_job: https://accendra.wd504.myworkdayjobs.com/AccendraCareers/job/3610-Accendra-India/Senior-Software-Engineer_REQ_26_70109
+- name: Meraki Labs
+  ats: ashby
+  token: Meraki-Labs
+  added: '2026-12-09'
+  from_job: https://jobs.ashbyhq.com/Meraki-Labs/85aac403-7aef-4018-9773-cb1e776c71d1?utm_source=qxryKz1V4B
+- name: Vertex
+  ats: workday
+  url: https://vertexinc.wd1.myworkdayjobs.com/VertexInc
+  added: '2026-12-09'
+  from_job: https://vertexinc.wd1.myworkdayjobs.com/en-US/VertexInc/job/Hyderabad-India/Principal-Software-Engineer_JR102704-1
+- name: Clario
+  ats: workday
+  url: https://clarioclinical.wd1.myworkdayjobs.com/clarioclinical_careers
+  added: '2026-12-09'
+  from_job: https://clarioclinical.wd1.myworkdayjobs.com/en-US/clarioclinical_careers/job/Bangalore-India/Software-Quality-Engineer--V-V-_R18352-3
+- name: Honeywell
+  ats: oracle
+  url: https://ibqbjb.fa.ocs.oraclecloud.com
+  site: CX_1
+  added: '2026-12-09'
+  from_job: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/162977
