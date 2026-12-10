@@ -937,3 +937,18 @@
   site: CX_1
   added: '2026-12-09'
   from_job: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/162977
+- name: SAP
+  ats: smartrecruiters
+  token: SAPITBusinessSysteme
+  added: '2026-12-10'
+  from_job: https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166368558-senior-platform-engineer-with-node-js-typescript-and-ai
+- name: Palo Alto Networks
+  ats: workday
+  url: https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers
+  added: '2026-12-10'
+  from_job: https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Sr-Staff-IT-Software-Engineer---AI---Full-Stack_JR-025526
+- name: Expedia Group
+  ats: workday
+  url: https://expedia.wd108.myworkdayjobs.com/search
+  added: '2026-12-10'
+  from_job: https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652
