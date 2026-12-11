@@ -952,3 +952,13 @@
   url: https://expedia.wd108.myworkdayjobs.com/search
   added: '2026-12-10'
   from_job: https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652
+- name: Applied Materials
+  ats: workday
+  url: https://amat.wd1.myworkdayjobs.com/External
+  added: '2026-12-11'
+  from_job: https://amat.wd1.myworkdayjobs.com/en-US/External/job/BangaloreIND/Software-QA-Engineer_R2630885
+- name: Natwest Digitalx
+  ats: workday
+  url: https://rbs.wd3.myworkdayjobs.com/RBS
+  added: '2026-12-11'
+  from_job: https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Bengaluru/Quality-Automation-Engineer--API-Testing--AVP_R-00286961-1
