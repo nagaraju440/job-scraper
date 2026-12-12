@@ -15,6 +15,8 @@ from urllib.parse import parse_qs, unquote, urlparse
 
 import requests
 
+from .ats import retry_after_seconds
+
 _LI = requests.Session()
 _LI.headers.update({
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -100,30 +102,42 @@ def parse_linkedin_job_page(page: str):
     return desc, apply_url
 
 
-def linkedin_details(job_ids, deadline=None, max_fail=4):
+def linkedin_details(job_ids, deadline=None, max_fail=4, tries=3):
     """Fetch description + external apply link for each LinkedIn job id (politely).
+    A 429 is retried for the same job (Retry-After if given, else 20 s, 40 s + jitter)
+    instead of skipping it; stops after max_fail jobs in a row fail.
     Returns {job_id: (description, apply_url)} and a list of error notes."""
-    got, errors, fails = {}, [], 0
+    got, errors, fails, n429 = {}, [], 0, 0
     for jid in job_ids:
         if deadline and time.time() > deadline:
             errors.append(f"linkedin details: time budget used up, {len(job_ids) - len(got)} left without description")
             break
-        try:
-            r = _LI.get(f"https://www.linkedin.com/jobs/view/{jid}", timeout=30)
-            if r.status_code == 429:
+        for attempt in range(tries):
+            try:
+                r = _LI.get(f"https://www.linkedin.com/jobs/view/{jid}", timeout=30)
+                if r.status_code == 429:
+                    n429 += 1
+                    if attempt == tries - 1:
+                        raise requests.HTTPError("429 rate limited (retries used up)")
+                    wait = retry_after_seconds(r)
+                    wait = wait if wait is not None else 20 * 2 ** attempt + random.uniform(0, 5)
+                    if deadline and time.time() + wait > deadline:
+                        raise requests.HTTPError("429 rate limited (no time left to wait)")
+                    time.sleep(wait)
+                    continue
+                r.raise_for_status()
+                if not urlparse(r.url).path.startswith("/jobs/view/"):
+                    raise ValueError(f"redirected to {urlparse(r.url).path}")
+                got[jid] = parse_linkedin_job_page(r.text)
+                fails = 0
+            except Exception as e:
                 fails += 1
-                time.sleep(30 * fails)
-                continue
-            r.raise_for_status()
-            if not urlparse(r.url).path.startswith("/jobs/view/"):
-                raise ValueError(f"redirected to {urlparse(r.url).path}")
-            got[jid] = parse_linkedin_job_page(r.text)
-            fails = 0
-        except Exception as e:
-            fails += 1
-            errors.append(f"linkedin job {jid}: {type(e).__name__}: {str(e)[:80]}")
+                errors.append(f"linkedin job {jid}: {type(e).__name__}: {str(e)[:80]}")
+            break
         if fails >= max_fail:
             errors.append(f"linkedin details: stopped after {max_fail} failures in a row")
             break
         time.sleep(random.uniform(2.0, 4.0))
+    if n429:
+        errors.append(f"linkedin details: {n429} responses were 429 (rate limited)")
     return got, errors

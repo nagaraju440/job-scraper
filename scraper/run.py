@@ -28,7 +28,8 @@ from pathlib import Path
 
 import yaml
 
-from .ats import FETCHERS, FeedDown, feed_from_url, feed_key, smartrecruiters_detail
+from . import ats
+from .ats import FETCHERS, FeedDown, OutOfTime, feed_from_url, feed_key, smartrecruiters_detail
 from .boards import jobspy_search, linkedin_details
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,11 +57,12 @@ def is_date_only(s):
     return bool(s) and bool(re.search(r"T00:00:00", str(s)))
 
 
-def fetch_company(c, max_age_days):
+def fetch_company(c, max_age_days, title_filter=None):
     kind = c["ats"]
     args = {k: v for k, v in c.items() if k not in ("name", "ats", "notes", "search")}
     if kind == "workday":
         args["max_age_days"] = max_age_days
+        args["title_filter"] = title_filter
     t0 = time.time()
     jobs, meta = FETCHERS[kind](c["name"], **args)
     return jobs, meta, round(time.time() - t0, 1)
@@ -126,20 +128,26 @@ def recent_seen(profile, today, days=3):
     return seen
 
 
-def fetch_all(companies, hours, health):
+def fetch_all(companies, hours, health, title_filter=None):
+    """Workday feeds run in their own 2-thread pool (they share one throttle in ats.py),
+    so a slow Workday queue never holds up the other career sites."""
     jobs_out = []
 
     def work(c):
         try:
-            jobs, meta, secs = fetch_company(c, max(2, hours // 24 + 1))
+            jobs, meta, secs = fetch_company(c, max(2, hours // 24 + 1), title_filter)
             return c, jobs, meta, secs, None, None
+        except OutOfTime as e:
+            return c, [], {"skipped": str(e)}, 0, None, None
         except FeedDown as e:
             return c, [], {}, 0, None, f"DOWN: {str(e)[:160]}"
         except Exception as e:
             return c, [], {}, 0, f"{type(e).__name__}: {str(e)[:200]}", None
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        for c, jobs, meta, secs, err, down in ex.map(work, companies):
+    with ThreadPoolExecutor(max_workers=6) as ex, ThreadPoolExecutor(max_workers=2) as wd:
+        futs = [(wd if c["ats"] == "workday" else ex).submit(work, c) for c in companies]
+        for fut in futs:
+            c, jobs, meta, secs, err, down = fut.result()
             health["companies"][c["name"]] = {"ats": c["ats"], "open": meta.get("open"),
                                              "fetched": len(jobs), "seconds": secs,
                                              "error": err, "down": down, **{k: v for k, v in meta.items() if k != "open"}}
@@ -147,9 +155,10 @@ def fetch_all(companies, hours, health):
                 health["problems"].append(f"{c['name']} ({c['ats']}): {err}")
             if down:
                 health["problems"].append(f"{c['name']} ({c['ats']}): {down} - will retry")
+            if meta.get("skipped"):
+                health["problems"].append(f"{c['name']} ({c['ats']}): skipped - {meta['skipped']}")
             jobs_out.extend(jobs)
     return jobs_out
-
 
 
 def write_profiles(cfg, all_jobs, names, outdir, today, since, retry, evening=False):
@@ -271,7 +280,7 @@ def main():
             print("no run today yet - nothing to retry")
             return 0
         prev_health = json.loads(hp.read_text())
-        failed = {n for n, h in prev_health["companies"].items() if h.get("error") or h.get("down")}
+        failed = {n for n, h in prev_health["companies"].items() if h.get("error") or h.get("down") or h.get("skipped")}
         companies = [c for c in companies if c["name"] in failed]
         print(f"retrying {len(companies)} feeds: {[c['name'] for c in companies]}")
         if not companies:
@@ -281,7 +290,23 @@ def main():
               **({"mode": "evening", "posted_on_ist": today.isoformat()} if a.evening else {}),
               "window_hours": hours, "companies": {}, "boards": {}, "problems": []}
 
-    all_jobs = fetch_all(companies, hours, health)
+    # Time budget, counted from the start of the run so the finish time is fixed:
+    # company feeds get feeds_min; the job boards get board_min more (plus whatever the
+    # feeds left unused) and the LinkedIn details detail_min after that.
+    # Evening: 15 + 65 + 20 = 100 min max, so a 15:55 UTC start is done by ~17:37 UTC.
+    b = cfg.get("boards", {})
+    feeds_min = b.get("evening_feeds_minutes", 15) if a.evening else b.get("feeds_minutes", 30)
+    board_min = b.get("evening_max_minutes", 15) if a.evening else b.get("max_minutes", 40)
+    detail_min = b.get("evening_details_minutes", 8) if a.evening else b.get("details_minutes", 20)
+    t_start = time.time()
+    if not a.validate:
+        ats.DEADLINE = t_start + 60 * feeds_min
+    # Workday detail calls only for titles some profile could keep (fewer requests)
+    title_filter = re.compile("|".join(f"(?:{p})" for prof in cfg["profiles"].values()
+                                       for p in prof["title_include"]), re.I)
+
+    all_jobs = fetch_all(companies, hours, health, None if a.validate else title_filter)
+    ats.DEADLINE = None
 
     if a.validate:
         (outdir / "validate.json").write_text(json.dumps(health, indent=1))
@@ -299,11 +324,8 @@ def main():
 
     # ---- job boards (discovery) - not repeated on a retry run
     if not a.retry_failed and not a.no_boards and cfg.get("boards", {}).get("enabled", True):
-        b = cfg["boards"]
-        # evening run must finish before the 23:30 IST nightly task: smaller time budget
-        board_min = b.get("evening_max_minutes", 15) if a.evening else b.get("max_minutes", 40)
-        detail_min = b.get("evening_details_minutes", 8) if a.evening else b.get("details_minutes", 20)
-        deadline = time.time() + 60 * board_min
+        # evening run must finish before the 23:30 IST nightly task (see the budget above)
+        deadline = t_start + 60 * (feeds_min + board_min)
         for prof_name, prof in cfg["profiles"].items():
             jobs, errs = jobspy_search(b["sites"], prof["board_terms"], b["location"],
                                        hours, b["results_per_term"], deadline=deadline)
@@ -333,7 +355,7 @@ def main():
                     j["apply_url"] = apply_url
         health["boards"]["linkedin_details"] = {"wanted": len(want), "fetched": len(got),
                                                 "with_apply_link": sum(1 for v in got.values() if v[1]),
-                                                "errors": errs[:10]}
+                                                "errors": errs[:9] + errs[-1:] if len(errs) > 10 else errs}
         if want and len(got) < 0.5 * len(want):
             health["problems"].append(f"linkedin details: only {len(got)}/{len(want)} descriptions fetched")
 
@@ -372,12 +394,31 @@ def main():
     (outdir / health_name).write_text(json.dumps(health, indent=1, ensure_ascii=False))
     print(json.dumps(summary, indent=1))
     feeds = health["companies"]
-    ok_feeds = sum(1 for h in feeds.values() if not h.get("error") and not h.get("down"))
+    ok_feeds = sum(1 for h in feeds.values() if not h.get("error") and not h.get("down") and not h.get("skipped"))
     print(f"company feeds OK: {ok_feeds}/{len(feeds)}; problems: {len(health['problems'])}")
     for p in health["problems"]:
         print("  -", p)
-    # fail the workflow (GitHub emails the owner) if many feeds broke
-    return 1 if ok_feeds < 0.8 * len(feeds) else 0
+    # Fail the workflow (GitHub emails the owner) only for real breakage:
+    #  - fewer than 80% of company feeds fetched (errors, down and time-budget skips all count), or
+    #  - a job board that was searched returned 0 jobs for every profile (the board scrape
+    #    itself is broken; a site skipped only because its time budget ran out does not count).
+    # A handful of feed errors stays a warning in health["problems"].
+    reasons = []
+    if feeds and ok_feeds < 0.8 * len(feeds):
+        reasons.append(f"company feeds OK {ok_feeds}/{len(feeds)} is below 80%")
+    profs = {k: v for k, v in health.get("boards", {}).items() if k in cfg["profiles"]}
+    for s in (cfg.get("boards", {}).get("sites", []) if profs and not prev_health else []):
+        tried = [k for k, v in profs.items()
+                 if sum(e.startswith(f"{s} '") and "time budget" in e for e in v["errors"])
+                 < len(cfg["profiles"][k]["board_terms"])]
+        if tried and all(profs[k]["counts"].get(f"jobspy-{s}", 0) == 0 for k in tried):
+            reasons.append(f"job board {s} returned 0 jobs for every profile")
+    if reasons:
+        print("FAILING the run:", "; ".join(reasons))
+    if not prev_health:
+        health["exit_reasons"] = reasons
+        (outdir / health_name).write_text(json.dumps(health, indent=1, ensure_ascii=False))
+    return 1 if reasons else 0
 
 
 if __name__ == "__main__":

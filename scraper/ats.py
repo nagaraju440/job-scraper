@@ -11,8 +11,11 @@ from __future__ import annotations
 import html
 import random
 import re
+import threading
 import time
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from urllib.parse import urlparse
 
 import requests
 
@@ -41,16 +44,98 @@ def _strip_html(s: str | None) -> str:
     return re.sub(r"\n\s*\n\s*\n+", "\n\n", s).strip()
 
 
+class OutOfTime(FeedDown):
+    """The run's company-feed time budget is used up; the feed was not (fully) fetched."""
+
+
+# Set by run.py: no new feed request starts after this time.time() value.
+DEADLINE = None
+
+
+def retry_after_seconds(r, cap=120.0):
+    """Seconds asked for by a Retry-After header (delta or HTTP date), capped; None if absent."""
+    v = (r.headers.get("Retry-After") or "").strip()
+    if not v:
+        return None
+    try:
+        secs = float(v)
+    except ValueError:
+        try:
+            secs = (parsedate_to_datetime(v) - datetime.now(timezone.utc)).total_seconds()
+        except (TypeError, ValueError):
+            return None
+    return max(0.0, min(secs, cap))
+
+
+class _Throttle:
+    """Spaces requests to one rate-limit group across all threads: at most one request
+    every `gap` seconds (+ random jitter), and everyone waits after a 429."""
+
+    def __init__(self, gap, jitter):
+        self.gap, self.jitter = gap, jitter
+        self.lock, self.next_at = threading.Lock(), 0.0
+
+    def wait(self):
+        with self.lock:
+            now = time.monotonic()
+            at = max(now, self.next_at)
+            self.next_at = at + self.gap + random.uniform(0, self.jitter)
+        if at > now:
+            time.sleep(at - now)
+
+    def back_off(self, secs):
+        with self.lock:
+            self.next_at = max(self.next_at, time.monotonic() + secs)
+
+
+# Every Workday tenant (nvidia.wd5.myworkdayjobs.com, adobe.wd5..., wd1.myworkdaysite.com/...)
+# sits behind the same Workday/Cloudflare edge, so the tenants share ONE throttle:
+# a request roughly every 0.6-1.2 s in total, never 6 parallel bursts.
+# Since 2026-11-16 that edge answers many requests with "429 + Cf-Mitigated: challenge"
+# (a bot check, not a quota). Waiting does not clear it, so a challenge gets one short
+# retry and then the feed is reported as failed - no long back-off, no workaround.
+_WORKDAY = _Throttle(gap=0.6, jitter=0.6)
+
+
+def _throttle_for(url):
+    host = urlparse(url).hostname or ""
+    if host.endswith((".myworkdayjobs.com", ".myworkdaysite.com")):
+        return _WORKDAY
+    return None
+
+
 def _request(method, url, tries=4, **kw):
-    """HTTP with retries on 429/5xx/timeouts and maintenance-page detection."""
+    """HTTP with retries on 429/5xx/timeouts and maintenance-page detection.
+    429 rate limit: honours Retry-After, else exponential backoff with jitter, and on a
+    Workday host the whole Workday group backs off. 429 Cloudflare challenge: one short
+    retry, then fail (see _WORKDAY)."""
+    th = _throttle_for(url)
+    if th:
+        tries = min(tries, 3)  # a challenged Workday tenant rarely clears on a 4th try
     last = None
     for i in range(tries):
+        if DEADLINE and time.time() > DEADLINE:
+            raise OutOfTime("company-feed time budget used up")
+        if th:
+            th.wait()
+        wait = 2 ** i + random.random()
         try:
             r = S.request(method, url, timeout=40, allow_redirects=True, **kw)
             if "maintenance" in r.url or "unavailable" in r.url:
                 raise FeedDown(f"maintenance page ({r.url})")
             if r.status_code in (429, 500, 502, 503, 504):
                 last = requests.HTTPError(f"{r.status_code} for {url}")
+                if r.status_code == 429:
+                    if r.headers.get("cf-mitigated") == "challenge":
+                        last = requests.HTTPError(f"429 (Cloudflare challenge) for {url}")
+                        if i >= 1:
+                            break
+                        wait = random.uniform(3, 5)
+                    else:  # a real rate limit: honour Retry-After, slow the whole group
+                        ra = retry_after_seconds(r)
+                        wait = ra if ra is not None else 4 * 2 ** i + random.uniform(0, 2)
+                        if th:
+                            th.back_off(wait)
             else:
                 r.raise_for_status()
                 ctype = r.headers.get("content-type", "")
@@ -59,7 +144,8 @@ def _request(method, url, tries=4, **kw):
                 return r.json()
         except (requests.ConnectionError, requests.Timeout) as e:
             last = e
-        time.sleep(2 ** i + random.random())
+        if i < tries - 1:
+            time.sleep(wait)
     if isinstance(last, requests.HTTPError) and str(last).startswith("503"):
         raise FeedDown(str(last))
     raise last
@@ -235,14 +321,16 @@ _INDIA_CITY = re.compile(
 
 
 def workday(company: str, url: str, country: str = "India", max_age_days: int = 2,
-            max_jobs: int = 1500, **_):
+            max_jobs: int = 1500, title_filter=None, **_):
     """url = the careers site, e.g. https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
     1. read the site's facets and apply its country filter (India),
     2. page through ALL matching postings (Workday returns the total only on the
        first page and wraps around past the end, so we stop at that total and
        de-duplicate by path),
     3. fetch the detail of every posting no older than max_age_days for the
-       exact start date, requisition id and full description."""
+       exact start date, requisition id and full description. With title_filter
+       (a compiled regex), postings whose title it does not match are dropped before
+       that detail call: no profile could keep them, so they are not requested."""
     m = re.match(r"https://(wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/([^/]+)/([^/?#]+)", url)
     if m:  # https://wd1.myworkdaysite.com/recruiting/<tenant>/<site>
         host, tenant, site = m.group(1), m.group(2), m.group(3)
@@ -275,18 +363,21 @@ def workday(company: str, url: str, country: str = "India", max_age_days: int = 
             seen.add(path)
             all_count += 1
             age = _workday_age_days(p.get("postedOn", ""))
+            if title_filter is not None and not title_filter.search(p.get("title") or ""):
+                continue
             if age is None or age <= max_age_days:
                 stubs.append(p)
         offset += 20
         if offset >= min(total, max_jobs):
             break
-        time.sleep(0.4)
         batch = page(facets, offset).get("jobPostings") or []
 
     out = []
     for p in stubs:
         try:
             d = _get(f"{api}{p['externalPath']}").get("jobPostingInfo", {})
+        except OutOfTime:
+            raise
         except Exception:
             d = {}
         start = d.get("startDate")
@@ -302,7 +393,6 @@ def workday(company: str, url: str, country: str = "India", max_age_days: int = 
             department="",
             description=_strip_html(d.get("jobDescription")),
         ))
-        time.sleep(0.3)
     return out, {"open": total, "listed": all_count, "country_filter": bool(facets)}
 
 
