@@ -967,3 +967,29 @@
   token: Soais-ArdentERP
   added: '2026-12-13'
   from_job: https://jobs.smartrecruiters.com/Soais-ArdentERP/744000166817798-sr-qa-selenium-python-immediate-joiners-only
+- name: Sparta Systems
+  ats: oracle
+  url: https://ibqbjb.fa.ocs.oraclecloud.com
+  site: CX
+  added: '2026-12-14'
+  from_job: https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/162991
+- name: Huron Consulting Group
+  ats: workday
+  url: https://huron.wd1.myworkdayjobs.com/huroncareers
+  added: '2026-12-14'
+  from_job: https://huron.wd1.myworkdayjobs.com/huroncareers/job/Bangalore-India---Outer-Ring-Road/Full-Stack-Software-Engineer---Cloud---SaaS_JR-0017474
+- name: Health Catalyst
+  ats: workday
+  url: https://healthcatalyst.wd5.myworkdayjobs.com/healthcatalystcareers
+  added: '2026-12-14'
+  from_job: https://healthcatalyst.wd5.myworkdayjobs.com/healthcatalystcareers/job/IN-Hyderabad/Test-Automation-Engineer_REQ-3342-1
+- name: Pitney Bowes
+  ats: workday
+  url: https://pitneybowes.wd1.myworkdayjobs.com/PBCareers
+  added: '2026-12-14'
+  from_job: https://pitneybowes.wd1.myworkdayjobs.com/PBCareers/job/IN-Sector-142-Noida/Senior-Quality-Assurance-Software-Engineer_R22585
+- name: KlearNow
+  ats: lever
+  token: klearnow
+  added: '2026-12-14'
+  from_job: https://jobs.lever.co/klearnow/3dacd379-89dd-4753-b108-6c4074084bc7?lever-source=Indeed
