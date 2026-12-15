@@ -993,3 +993,29 @@
   token: klearnow
   added: '2026-12-14'
   from_job: https://jobs.lever.co/klearnow/3dacd379-89dd-4753-b108-6c4074084bc7?lever-source=Indeed
+- name: Plane Software, Inc.
+  ats: ashby
+  token: plane
+  added: '2026-12-15'
+  from_job: https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3?utm_source=QKw082qzyW
+- name: Qlub
+  ats: ashby
+  token: qlub
+  added: '2026-12-15'
+  from_job: https://jobs.ashbyhq.com/qlub/a847234c-ff6b-462a-bb5e-09789be5b8fd?utm_source=MjjdWKXkAX
+- name: Brookfield Asset Management
+  ats: workday
+  url: https://brookfield.wd5.myworkdayjobs.com/brookfield
+  added: '2026-12-15'
+  from_job: https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Hyderabad-India/Associate---QA-Automation-Test-Engineer--Playwright--Selenium--Python-_2026-516
+- name: Finastra
+  ats: workday
+  url: https://finastra.wd3.myworkdayjobs.com/FINC
+  added: '2026-12-15'
+  from_job: https://finastra.wd3.myworkdayjobs.com/en-US/FINC/job/Pune/Quality-Assurance-Engineer-TP2_REQ0726_0037812-1
+- name: Vertiv
+  ats: oracle
+  url: https://egup.fa.us2.oraclecloud.com
+  site: CX_1
+  added: '2026-12-15'
+  from_job: https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/20292739
