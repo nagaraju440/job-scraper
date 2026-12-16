@@ -1019,3 +1019,54 @@
   site: CX_1
   added: '2026-12-15'
   from_job: https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/20292739
+- name: Xylem Water Solutions
+  ats: workday
+  url: https://xylem.wd5.myworkdayjobs.com/xylem-careers
+  added: '2026-12-16'
+  from_job: https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Vadodara-73-East-Ave/Forward-Deployed-Full-Stack-Engineer_R51890-1
+- name: Regal Rexnord
+  ats: workday
+  url: https://regalrexnord.wd1.myworkdayjobs.com/Careers
+  added: '2026-12-16'
+  from_job: https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Hyderabad-Telangana-India/Software-Engineer-II_R26_06429?locationCountry=c4f78be1a8f14da0ab49ce1162348a5e
+- name: top.legal
+  ats: smartrecruiters
+  token: toplegal
+  added: '2026-12-16'
+  from_job: https://jobs.smartrecruiters.com/toplegal/744000167420399-ai-enabled-fullstack-engineer-sde-i-ii-iii
+- name: diconium group
+  ats: workday
+  url: https://diconium.wd3.myworkdayjobs.com/diconium
+  added: '2026-12-16'
+  from_job: https://diconium.wd3.myworkdayjobs.com/en-US/diconium/job/Bangalore/Fullstack-Engineer_JR101997
+- name: Ingram Micro
+  ats: workday
+  url: https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro
+  added: '2026-12-16'
+  from_job: https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/Mumbai-India/Software-Engineer--Full-Stack-_R-117074
+- name: Fidelity International
+  ats: workday
+  url: https://fil.wd3.myworkdayjobs.com/jobs
+  added: '2026-12-16'
+  from_job: https://fil.wd3.myworkdayjobs.com/en-US/jobs/job/Gurgaon-Office/Senior-Analyst-Programmer--Full-Stack-_J71537-1
+- name: ShyftLabs
+  ats: lever
+  token: shyftlabs
+  added: '2026-12-16'
+  from_job: https://jobs.lever.co/shyftlabs/84266f62-f64a-4557-ab11-5fe42dc7b9ac?lever-source=Indeed
+- name: Cytel Inc
+  ats: oracle
+  url: https://iblyjb.fa.ocs.oraclecloud.com
+  site: CX_xx
+  added: '2026-12-16'
+  from_job: https://iblyjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/1988
+- name: Teladoc Health
+  ats: workday
+  url: https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring
+  added: '2026-12-16'
+  from_job: https://teladoc.wd503.myworkdayjobs.com/en-US/teladochealth_is_hiring/job/IND---Hyderabad---Remote/Staff--Full-Stack-Engineer_JR21396
+- name: Ryan, LLC
+  ats: workday
+  url: https://ryan.wd1.myworkdayjobs.com/RyanCareers
+  added: '2026-12-16'
+  from_job: https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Hyderabad-Block-A/Senior-Engineer---Full-Stack_R0019024-2
