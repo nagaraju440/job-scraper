@@ -1070,3 +1070,38 @@
   url: https://ryan.wd1.myworkdayjobs.com/RyanCareers
   added: '2026-12-16'
   from_job: https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Hyderabad-Block-A/Senior-Engineer---Full-Stack_R0019024-2
+- name: RingCentral
+  ats: workday
+  url: https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers
+  added: '2026-12-17'
+  from_job: https://ringcentral.wd1.myworkdayjobs.com/en-US/RingCentral_Careers/job/Bangalore-India/Staff-Backend-Engineer---Elasticsearch_R078925
+- name: Nagarro
+  ats: smartrecruiters
+  token: Nagarro1
+  added: '2026-12-17'
+  from_job: https://jobs.smartrecruiters.com/Nagarro1/744000167596928-senior-staff-engineer-full-stack-development-
+- name: Playpower Labs
+  ats: ashby
+  token: playpowerlabs
+  added: '2026-12-17'
+  from_job: https://jobs.ashbyhq.com/playpowerlabs/2d4eb20a-ab12-488e-bbdc-e0e2a49850a5?utm_source=4RqKDL52pj
+- name: VIAVI Solutions
+  ats: workday
+  url: https://viavisolutions.wd1.myworkdayjobs.com/careers
+  added: '2026-12-17'
+  from_job: https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Chennai-IND/Full-Stack-Software-Engineer_260005466
+- name: Motorola Solutions
+  ats: workday
+  url: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
+  added: '2026-12-17'
+  from_job: https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R71772
+- name: DDN
+  ats: ashby
+  token: ddn
+  added: '2026-12-17'
+  from_job: https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996?utm_source=56xdpNy2B3
+- name: OTIS
+  ats: workday
+  url: https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway
+  added: '2026-12-17'
+  from_job: https://otis.wd504.myworkdayjobs.com/en-US/REC_Ext_Gateway/job/Unit-2A--2B-Octave-Block-6th-floor-Parcel---4-Salarpuria-Sattva---Knowledge-City-Madhapur-Hyderabad-Telangana-India-ZipPostal-Code-500081/Technology-Lead--QA_20173042
