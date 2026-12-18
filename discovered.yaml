@@ -1105,3 +1105,18 @@
   url: https://otis.wd504.myworkdayjobs.com/REC_Ext_Gateway
   added: '2026-12-17'
   from_job: https://otis.wd504.myworkdayjobs.com/en-US/REC_Ext_Gateway/job/Unit-2A--2B-Octave-Block-6th-floor-Parcel---4-Salarpuria-Sattva---Knowledge-City-Madhapur-Hyderabad-Telangana-India-ZipPostal-Code-500081/Technology-Lead--QA_20173042
+- name: Mobility Global
+  ats: workday
+  url: https://mobility.wd503.myworkdayjobs.com/Mobility
+  added: '2026-12-18'
+  from_job: https://mobility.wd503.myworkdayjobs.com/en-US/Mobility/job/Bengaluru-Karnataka/Senior-Full-Stack-Engineer--Python--React-or-Angular-_474
+- name: SigFig
+  ats: lever
+  token: tandems
+  added: '2026-12-18'
+  from_job: https://jobs.lever.co/tandems/0d4255d1-21e1-4159-b30f-9afb1d66b631?lever-source=Indeed
+- name: Consertus
+  ats: workday
+  url: https://consertus.wd501.myworkdayjobs.com/consertuscareers
+  added: '2026-12-18'
+  from_job: https://consertus.wd501.myworkdayjobs.com/en-US/consertuscareers/job/IND-Pune/QA-Engineer--Mobile-and-Web-_JR1794
