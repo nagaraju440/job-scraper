@@ -1,0 +1,3714 @@
+{
+ "run_at_ist": "2026-12-26T21:26+05:30",
+ "mode": "evening",
+ "posted_on_ist": "2026-12-26",
+ "window_hours": 24,
+ "companies": {
+  "NVIDIA": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "down": null
+  },
+  "Salesforce": {
+   "ats": "workday",
+   "open": 66,
+   "fetched": 0,
+   "seconds": 8.0,
+   "error": null,
+   "down": null,
+   "listed": 66,
+   "country_filter": true
+  },
+  "Adobe": {
+   "ats": "workday",
+   "open": 57,
+   "fetched": 0,
+   "seconds": 8.1,
+   "error": null,
+   "down": null,
+   "listed": 57,
+   "country_filter": true
+  },
+  "PayPal": {
+   "ats": "workday",
+   "open": 49,
+   "fetched": 0,
+   "seconds": 5.4,
+   "error": null,
+   "down": null,
+   "listed": 49,
+   "country_filter": true
+  },
+  "Mastercard": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "down": null
+  },
+  "Target": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs",
+   "down": null
+  },
+  "Autodesk": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs",
+   "down": null
+  },
+  "Workday": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "down": null
+  },
+  "Stripe": {
+   "ats": "greenhouse",
+   "open": 721,
+   "fetched": 721,
+   "seconds": 1.1,
+   "error": null,
+   "down": null
+  },
+  "Databricks": {
+   "ats": "greenhouse",
+   "open": 719,
+   "fetched": 719,
+   "seconds": 1.9,
+   "error": null,
+   "down": null
+  },
+  "Twilio": {
+   "ats": "greenhouse",
+   "open": 111,
+   "fetched": 111,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "Coinbase": {
+   "ats": "greenhouse",
+   "open": 214,
+   "fetched": 214,
+   "seconds": 0.5,
+   "error": null,
+   "down": null
+  },
+  "Okta": {
+   "ats": "greenhouse",
+   "open": 314,
+   "fetched": 314,
+   "seconds": 0.7,
+   "error": null,
+   "down": null
+  },
+  "Postman": {
+   "ats": "workday",
+   "open": 17,
+   "fetched": 0,
+   "seconds": 2.9,
+   "error": null,
+   "down": null,
+   "listed": 17,
+   "country_filter": true
+  },
+  "PhonePe": {
+   "ats": "smartrecruiters",
+   "open": 186,
+   "fetched": 186,
+   "seconds": 2.1,
+   "error": null,
+   "down": null
+  },
+  "Groww": {
+   "ats": "greenhouse",
+   "open": 8,
+   "fetched": 8,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Rubrik": {
+   "ats": "greenhouse",
+   "open": 234,
+   "fetched": 234,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "Cloudflare": {
+   "ats": "greenhouse",
+   "open": 542,
+   "fetched": 542,
+   "seconds": 2.5,
+   "error": null,
+   "down": null
+  },
+  "GitLab": {
+   "ats": "greenhouse",
+   "open": 246,
+   "fetched": 246,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "MongoDB": {
+   "ats": "greenhouse",
+   "open": 441,
+   "fetched": 441,
+   "seconds": 1.1,
+   "error": null,
+   "down": null
+  },
+  "Elastic": {
+   "ats": "greenhouse",
+   "open": 316,
+   "fetched": 316,
+   "seconds": 1.8,
+   "error": null,
+   "down": null
+  },
+  "Meesho": {
+   "ats": "lever",
+   "open": 63,
+   "fetched": 63,
+   "seconds": 0.6,
+   "error": null,
+   "down": null
+  },
+  "CRED": {
+   "ats": "lever",
+   "open": 15,
+   "fetched": 15,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "Zeta": {
+   "ats": "lever",
+   "open": 31,
+   "fetched": 31,
+   "seconds": 1.0,
+   "error": null,
+   "down": null
+  },
+  "Razorpay": {
+   "ats": "greenhouse",
+   "open": 20,
+   "fetched": 20,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Notion": {
+   "ats": "ashby",
+   "open": 174,
+   "fetched": 174,
+   "seconds": 1.0,
+   "error": null,
+   "down": null
+  },
+  "Ramp": {
+   "ats": "ashby",
+   "open": 178,
+   "fetched": 178,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "Visa": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
+   "down": null
+  },
+  "ServiceNow": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Freshworks": {
+   "ats": "smartrecruiters",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Microsoft": {
+   "ats": "eightfold",
+   "open": 187,
+   "fetched": 9,
+   "seconds": 6.2,
+   "error": null,
+   "down": null
+  },
+  "Amazon": {
+   "ats": "amazon",
+   "open": 337,
+   "fetched": 3,
+   "seconds": 4.4,
+   "error": null,
+   "down": null
+  },
+  "Ford Motor Company": {
+   "ats": "oracle",
+   "open": 744,
+   "fetched": 2,
+   "seconds": 4.7,
+   "error": null,
+   "down": null
+  },
+  "DP World": {
+   "ats": "oracle",
+   "open": 535,
+   "fetched": 11,
+   "seconds": 11.8,
+   "error": null,
+   "down": null
+  },
+  "Ralliant": {
+   "ats": "oracle",
+   "open": 336,
+   "fetched": 0,
+   "seconds": 2.1,
+   "error": null,
+   "down": null
+  },
+  "HighLevel": {
+   "ats": "lever",
+   "open": 79,
+   "fetched": 79,
+   "seconds": 5.1,
+   "error": null,
+   "down": null
+  },
+  "Newfold Digital": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://web.wd1.myworkdayjobs.com/wday/cxs/web/ExternalCareerSite/jobs",
+   "down": null
+  },
+  "Aspen Technology": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://aspentech.wd5.myworkdayjobs.com/wday/cxs/aspentech/AspenTech/jobs",
+   "down": null
+  },
+  "CrowdStrike": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
+   "down": null
+  },
+  "Backbase": {
+   "ats": "greenhouse",
+   "open": 41,
+   "fetched": 41,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Levi Strauss & Co.": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://levistraussandco.wd5.myworkdayjobs.com/wday/cxs/levistraussandco/External/jobs",
+   "down": null
+  },
+  "Cohere Health": {
+   "ats": "greenhouse",
+   "open": 58,
+   "fetched": 58,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "bp": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs",
+   "down": null
+  },
+  "Coursera": {
+   "ats": "greenhouse",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true",
+   "down": null
+  },
+  "Airbus": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
+   "down": null
+  },
+  "The Hartford": {
+   "ats": "workday",
+   "open": 57,
+   "fetched": 3,
+   "seconds": 25.4,
+   "error": null,
+   "down": null,
+   "listed": 57,
+   "country_filter": true
+  },
+  "RELX": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs",
+   "down": null
+  },
+  "Yext": {
+   "ats": "greenhouse",
+   "open": 27,
+   "fetched": 27,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "UiPath": {
+   "ats": "ashby",
+   "open": 105,
+   "fetched": 105,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Arctic Wolf": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/jobs",
+   "down": null
+  },
+  "Itron": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://itron.wd5.myworkdayjobs.com/wday/cxs/itron/Itron/jobs",
+   "down": null
+  },
+  "Gartner": {
+   "ats": "workday",
+   "open": 35,
+   "fetched": 0,
+   "seconds": 6.4,
+   "error": null,
+   "down": null,
+   "listed": 35,
+   "country_filter": true
+  },
+  "NCR Voyix": {
+   "ats": "workday",
+   "open": 44,
+   "fetched": 0,
+   "seconds": 8.3,
+   "error": null,
+   "down": null,
+   "listed": 44,
+   "country_filter": true
+  },
+  "SOTI": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/Careers/jobs",
+   "down": null
+  },
+  "G-P": {
+   "ats": "greenhouse",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Fanatics Commerce": {
+   "ats": "greenhouse",
+   "open": 206,
+   "fetched": 206,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Stryker": {
+   "ats": "workday",
+   "open": 81,
+   "fetched": 0,
+   "seconds": 10.6,
+   "error": null,
+   "down": null,
+   "listed": 81,
+   "country_filter": true
+  },
+  "SupplyHouse.com": {
+   "ats": "greenhouse",
+   "open": 19,
+   "fetched": 19,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Qualys": {
+   "ats": "workday",
+   "open": 1,
+   "fetched": 0,
+   "seconds": 3.3,
+   "error": null,
+   "down": null,
+   "listed": 1,
+   "country_filter": true
+  },
+  "SonicWall": {
+   "ats": "greenhouse",
+   "open": 43,
+   "fetched": 43,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Headout": {
+   "ats": "greenhouse",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutcareers/jobs?content=true",
+   "down": null
+  },
+  "Agilon Health": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 0,
+   "seconds": 2.2,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": false
+  },
+  "Rakuten Symphony": {
+   "ats": "workday",
+   "open": 27,
+   "fetched": 0,
+   "seconds": 9.4,
+   "error": null,
+   "down": null,
+   "listed": 27,
+   "country_filter": true
+  },
+  "Curriculum Associates": {
+   "ats": "workday",
+   "open": 12,
+   "fetched": 0,
+   "seconds": 2.4,
+   "error": null,
+   "down": null,
+   "listed": 12,
+   "country_filter": true
+  },
+  "OpenGov": {
+   "ats": "ashby",
+   "open": 69,
+   "fetched": 69,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Crunchyroll": {
+   "ats": "greenhouse",
+   "open": 85,
+   "fetched": 85,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Wells Fargo": {
+   "ats": "workday",
+   "open": 45,
+   "fetched": 0,
+   "seconds": 5.6,
+   "error": null,
+   "down": null,
+   "listed": 45,
+   "country_filter": true
+  },
+  "U.S. Bank": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs",
+   "down": null
+  },
+  "Capital One": {
+   "ats": "workday",
+   "open": 7,
+   "fetched": 0,
+   "seconds": 0.9,
+   "error": null,
+   "down": null,
+   "listed": 7,
+   "country_filter": true
+  },
+  "GE HealthCare": {
+   "ats": "workday",
+   "open": 160,
+   "fetched": 1,
+   "seconds": 13.4,
+   "error": null,
+   "down": null,
+   "listed": 160,
+   "country_filter": true
+  },
+  "PUMA": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://puma.wd502.myworkdayjobs.com/wday/cxs/puma/Jobs_at_Puma/jobs",
+   "down": null
+  },
+  "MSD": {
+   "ats": "workday",
+   "open": 49,
+   "fetched": 0,
+   "seconds": 7.3,
+   "error": null,
+   "down": null,
+   "listed": 49,
+   "country_filter": true
+  },
+  "Bristol Myers Squibb": {
+   "ats": "workday",
+   "open": 45,
+   "fetched": 0,
+   "seconds": 13.2,
+   "error": null,
+   "down": null,
+   "listed": 45,
+   "country_filter": true
+  },
+  "Renesas Electronics": {
+   "ats": "smartrecruiters",
+   "open": 79,
+   "fetched": 79,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "tiket.com": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://tiketdotcom.wd3.myworkdayjobs.com/wday/cxs/tiketdotcom/Tiket_Careers/jobs",
+   "down": null
+  },
+  "Bosch": {
+   "ats": "smartrecruiters",
+   "open": 564,
+   "fetched": 564,
+   "seconds": 4.3,
+   "error": null,
+   "down": null
+  },
+  "H&M": {
+   "ats": "smartrecruiters",
+   "open": 110,
+   "fetched": 110,
+   "seconds": 1.1,
+   "error": null,
+   "down": null
+  },
+  "Procore": {
+   "ats": "workday",
+   "open": 9,
+   "fetched": 0,
+   "seconds": 3.7,
+   "error": null,
+   "down": null,
+   "listed": 9,
+   "country_filter": true
+  },
+  "Guardian Life Insurance": {
+   "ats": "workday",
+   "open": 82,
+   "fetched": 0,
+   "seconds": 6.8,
+   "error": null,
+   "down": null,
+   "listed": 82,
+   "country_filter": false
+  },
+  "ClickHouse": {
+   "ats": "ashby",
+   "open": 228,
+   "fetched": 228,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Fox Corporation": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs",
+   "down": null
+  },
+  "A.P. Moller - Maersk": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+   "down": null
+  },
+  "Light & Wonder": {
+   "ats": "workday",
+   "open": 34,
+   "fetched": 0,
+   "seconds": 3.4,
+   "error": null,
+   "down": null,
+   "listed": 34,
+   "country_filter": true
+  },
+  "Nike": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs",
+   "down": null
+  },
+  "FactSet": {
+   "ats": "workday",
+   "open": 19,
+   "fetched": 0,
+   "seconds": 1.4,
+   "error": null,
+   "down": null,
+   "listed": 19,
+   "country_filter": true
+  },
+  "Citi": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+   "down": null
+  },
+  "eBay": {
+   "ats": "workday",
+   "open": 88,
+   "fetched": 0,
+   "seconds": 10.2,
+   "error": null,
+   "down": null,
+   "listed": 88,
+   "country_filter": true
+  },
+  "Snowflake": {
+   "ats": "ashby",
+   "open": 398,
+   "fetched": 398,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Blue Yonder": {
+   "ats": "workday",
+   "open": 75,
+   "fetched": 6,
+   "seconds": 15.9,
+   "error": null,
+   "down": null,
+   "listed": 75,
+   "country_filter": true
+  },
+  "Nextpower": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://nextracker.wd5.myworkdayjobs.com/wday/cxs/nextracker/nextpower_careers/jobs",
+   "down": null
+  },
+  "Barclays": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+   "down": null
+  },
+  "Blackbaud": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://blackbaud.wd1.myworkdayjobs.com/wday/cxs/blackbaud/ExternalCareers/jobs",
+   "down": null
+  },
+  "Walmart Global Tech": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "QAD": {
+   "ats": "smartrecruiters",
+   "open": 51,
+   "fetched": 51,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Platform Science": {
+   "ats": "greenhouse",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "ZoomInfo": {
+   "ats": "greenhouse",
+   "open": 76,
+   "fetched": 76,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "iManage": {
+   "ats": "greenhouse",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "ChargePoint": {
+   "ats": "greenhouse",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Agoda": {
+   "ats": "greenhouse",
+   "open": 295,
+   "fetched": 295,
+   "seconds": 0.7,
+   "error": null,
+   "down": null
+  },
+  "GoDaddy": {
+   "ats": "greenhouse",
+   "open": 18,
+   "fetched": 18,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Diligent": {
+   "ats": "greenhouse",
+   "open": 6,
+   "fetched": 6,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Hinge Health": {
+   "ats": "ashby",
+   "open": 73,
+   "fetched": 73,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "NETGEAR": {
+   "ats": "ashby",
+   "open": 47,
+   "fetched": 47,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "SpotOn": {
+   "ats": "ashby",
+   "open": 59,
+   "fetched": 59,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "Endpoint Clinical": {
+   "ats": "lever",
+   "open": 23,
+   "fetched": 23,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "Foodsmart": {
+   "ats": "lever",
+   "open": 19,
+   "fetched": 19,
+   "seconds": 0.5,
+   "error": null,
+   "down": null
+  },
+  "SolarWinds": {
+   "ats": "greenhouse",
+   "open": 75,
+   "fetched": 75,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "NICE": {
+   "ats": "greenhouse",
+   "open": 160,
+   "fetched": 160,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Atolls": {
+   "ats": "greenhouse",
+   "open": 6,
+   "fetched": 6,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Menlo Security": {
+   "ats": "ashby",
+   "open": 22,
+   "fetched": 22,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "ixigo": {
+   "ats": "smartrecruiters",
+   "open": 9,
+   "fetched": 9,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Fanatics": {
+   "ats": "greenhouse",
+   "open": 45,
+   "fetched": 45,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Sonatype": {
+   "ats": "lever",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 3.6,
+   "error": null,
+   "down": null
+  },
+  "Porter": {
+   "ats": "lever",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "Nextiva": {
+   "ats": "greenhouse",
+   "open": 19,
+   "fetched": 19,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Xometry": {
+   "ats": "greenhouse",
+   "open": 275,
+   "fetched": 275,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "SimpliSafe": {
+   "ats": "greenhouse",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Poppulo": {
+   "ats": "greenhouse",
+   "open": 7,
+   "fetched": 7,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Nasdaq": {
+   "ats": "greenhouse",
+   "open": 133,
+   "fetched": 133,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Juniper Square": {
+   "ats": "ashby",
+   "open": 41,
+   "fetched": 41,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "OneTrust": {
+   "ats": "greenhouse",
+   "open": 117,
+   "fetched": 117,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Cleo (India)": {
+   "ats": "greenhouse",
+   "open": 7,
+   "fetched": 7,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "SmartBear": {
+   "ats": "greenhouse",
+   "open": 9,
+   "fetched": 9,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "DigiCert": {
+   "ats": "greenhouse",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Payoneer": {
+   "ats": "greenhouse",
+   "open": 107,
+   "fetched": 107,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Instawork": {
+   "ats": "greenhouse",
+   "open": 51,
+   "fetched": 51,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Harvey": {
+   "ats": "ashby",
+   "open": 329,
+   "fetched": 329,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "ConnectWise": {
+   "ats": "greenhouse",
+   "open": 56,
+   "fetched": 56,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Sophos": {
+   "ats": "lever",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "ScienceLogic": {
+   "ats": "ashby",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Fivetran": {
+   "ats": "greenhouse",
+   "open": 170,
+   "fetched": 170,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "Experian": {
+   "ats": "smartrecruiters",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Celigo": {
+   "ats": "greenhouse",
+   "open": 12,
+   "fetched": 12,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "NielsenIQ": {
+   "ats": "smartrecruiters",
+   "open": 69,
+   "fetched": 69,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "AlphaSense": {
+   "ats": "greenhouse",
+   "open": 157,
+   "fetched": 157,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "AlphaSense India": {
+   "ats": "greenhouse",
+   "open": 31,
+   "fetched": 31,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Xplor": {
+   "ats": "smartrecruiters",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Inovalon": {
+   "ats": "ashby",
+   "open": 55,
+   "fetched": 55,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Mattel": {
+   "ats": "smartrecruiters",
+   "open": 24,
+   "fetched": 24,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Zocdoc": {
+   "ats": "greenhouse",
+   "open": 63,
+   "fetched": 63,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Forbes Advisor": {
+   "ats": "greenhouse",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Mirantis": {
+   "ats": "smartrecruiters",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "JumpCloud": {
+   "ats": "lever",
+   "open": 28,
+   "fetched": 28,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Elsevier": {
+   "ats": "greenhouse",
+   "open": 5,
+   "fetched": 5,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Pocket FM": {
+   "ats": "lever",
+   "open": 9,
+   "fetched": 9,
+   "seconds": 7.3,
+   "error": null,
+   "down": null
+  },
+  "66degrees": {
+   "ats": "greenhouse",
+   "open": 12,
+   "fetched": 12,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Jade Global": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Playlist": {
+   "ats": "greenhouse",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/playlist/jobs?content=true",
+   "down": null
+  },
+  "Cognite": {
+   "ats": "greenhouse",
+   "open": 62,
+   "fetched": 62,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Sigmoid": {
+   "ats": "greenhouse",
+   "open": 48,
+   "fetched": 48,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Anaplan": {
+   "ats": "greenhouse",
+   "open": 122,
+   "fetched": 122,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Entrata": {
+   "ats": "lever",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Paytm": {
+   "ats": "lever",
+   "open": 188,
+   "fetched": 188,
+   "seconds": 1.6,
+   "error": null,
+   "down": null
+  },
+  "TransPerfect": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Zscaler": {
+   "ats": "greenhouse",
+   "open": 320,
+   "fetched": 320,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "Sia Partners": {
+   "ats": "smartrecruiters",
+   "open": 18,
+   "fetched": 18,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "WPP": {
+   "ats": "greenhouse",
+   "open": 192,
+   "fetched": 192,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Altisource": {
+   "ats": "smartrecruiters",
+   "open": 70,
+   "fetched": 70,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Point72": {
+   "ats": "greenhouse",
+   "open": 202,
+   "fetched": 202,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "YipitData": {
+   "ats": "greenhouse",
+   "open": 35,
+   "fetched": 35,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "WeWork India": {
+   "ats": "smartrecruiters",
+   "open": 1,
+   "fetched": 1,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Ethos": {
+   "ats": "greenhouse",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Narayana Health": {
+   "ats": "smartrecruiters",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Evident": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Rebel Foods": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Thales": {
+   "ats": "smartrecruiters",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Miratech": {
+   "ats": "smartrecruiters",
+   "open": 201,
+   "fetched": 201,
+   "seconds": 1.8,
+   "error": null,
+   "down": null
+  },
+  "Altera Corporation": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
+   "down": null
+  },
+  "Quantiphi Analytics Solutions": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://quantiphi.wd1.myworkdayjobs.com/wday/cxs/quantiphi/Careers_at_Quantiphi/jobs",
+   "down": null
+  },
+  "Dentsu Webchutney": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://dentsuaegis.wd3.myworkdayjobs.com/wday/cxs/dentsuaegis/DAN_GLOBAL/jobs",
+   "down": null
+  },
+  "Tsys Global Solutions": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs",
+   "down": null
+  },
+  "Candescent": {
+   "ats": "workday",
+   "open": 27,
+   "fetched": 0,
+   "seconds": 2.2,
+   "error": null,
+   "down": null,
+   "listed": 27,
+   "country_filter": true
+  },
+  "Betsol": {
+   "ats": "smartrecruiters",
+   "open": 32,
+   "fetched": 32,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "DHR Holding India": {
+   "ats": "workday",
+   "open": 114,
+   "fetched": 1,
+   "seconds": 28.0,
+   "error": null,
+   "down": null,
+   "listed": 114,
+   "country_filter": true
+  },
+  "Cisco": {
+   "ats": "workday",
+   "open": 306,
+   "fetched": 4,
+   "seconds": 31.3,
+   "error": null,
+   "down": null,
+   "listed": 306,
+   "country_filter": true
+  },
+  "AMERICAN EXPRESS": {
+   "ats": "oracle",
+   "open": 306,
+   "fetched": 12,
+   "seconds": 10.3,
+   "error": null,
+   "down": null
+  },
+  "Kyndryl": {
+   "ats": "workday",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 6.7,
+   "error": null,
+   "down": null,
+   "listed": 0,
+   "country_filter": false
+  },
+  "Trek Bikes": {
+   "ats": "workday",
+   "open": 4,
+   "fetched": 0,
+   "seconds": 2.9,
+   "error": null,
+   "down": null,
+   "listed": 4,
+   "country_filter": true
+  },
+  "Pattern Technologies": {
+   "ats": "lever",
+   "open": 79,
+   "fetched": 79,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Thomson Reuters": {
+   "ats": "workday",
+   "open": 24,
+   "fetched": 0,
+   "seconds": 4.5,
+   "error": null,
+   "down": null,
+   "listed": 24,
+   "country_filter": true
+  },
+  "Trackmind": {
+   "ats": "lever",
+   "open": 11,
+   "fetched": 11,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Incadea": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/Incadea/jobs",
+   "down": null
+  },
+  "Sumo Logic": {
+   "ats": "greenhouse",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Iqvia Biotech": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs",
+   "down": null
+  },
+  "Vanguard": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
+   "down": null
+  },
+  "ABC Fitness Solutions": {
+   "ats": "workday",
+   "open": 4,
+   "fetched": 0,
+   "seconds": 6.2,
+   "error": null,
+   "down": null,
+   "listed": 4,
+   "country_filter": true
+  },
+  "HP": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "down": null
+  },
+  "Hewlett Packard Enterprise ": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "down": null
+  },
+  "Sopra Steria": {
+   "ats": "smartrecruiters",
+   "open": 84,
+   "fetched": 84,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Circles": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://circles.wd103.myworkdayjobs.com/wday/cxs/circles/Circles/jobs",
+   "down": null
+  },
+  "Experity": {
+   "ats": "workday",
+   "open": 16,
+   "fetched": 0,
+   "seconds": 2.1,
+   "error": null,
+   "down": null,
+   "listed": 16,
+   "country_filter": true
+  },
+  "Bidgely, Inc": {
+   "ats": "ashby",
+   "open": 16,
+   "fetched": 16,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "MRI Software": {
+   "ats": "workday",
+   "open": 15,
+   "fetched": 0,
+   "seconds": 2.2,
+   "error": null,
+   "down": null,
+   "listed": 15,
+   "country_filter": true
+  },
+  "Mouser": {
+   "ats": "oracle",
+   "open": 96,
+   "fetched": 0,
+   "seconds": 1.0,
+   "error": null,
+   "down": null
+  },
+  "Nemetschek India": {
+   "ats": "smartrecruiters",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 0.4,
+   "error": null,
+   "down": null
+  },
+  "DXC Technology": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
+   "down": null
+  },
+  "ZEISS Group": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs",
+   "down": null
+  },
+  "Protolabs": {
+   "ats": "lever",
+   "open": 72,
+   "fetched": 72,
+   "seconds": 8.2,
+   "error": null,
+   "down": null
+  },
+  "Xoom": {
+   "ats": "workday",
+   "open": 49,
+   "fetched": 0,
+   "seconds": 7.3,
+   "error": null,
+   "down": null,
+   "listed": 49,
+   "country_filter": true
+  },
+  "Legato": {
+   "ats": "workday",
+   "open": 2,
+   "fetched": 0,
+   "seconds": 3.6,
+   "error": null,
+   "down": null,
+   "listed": 2,
+   "country_filter": true
+  },
+  "Hitachi Energy": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
+   "down": null
+  },
+  "Crowe Capability Center - India": {
+   "ats": "workday",
+   "open": 52,
+   "fetched": 0,
+   "seconds": 3.7,
+   "error": null,
+   "down": null,
+   "listed": 52,
+   "country_filter": true
+  },
+  "Oracle": {
+   "ats": "oracle",
+   "open": 3294,
+   "fetched": 4,
+   "seconds": 6.5,
+   "error": null,
+   "down": null
+  },
+  "Solera": {
+   "ats": "workday",
+   "open": 26,
+   "fetched": 1,
+   "seconds": 5.5,
+   "error": null,
+   "down": null,
+   "listed": 26,
+   "country_filter": true
+  },
+  "State Street": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+   "down": null
+  },
+  "Cordance": {
+   "ats": "greenhouse",
+   "open": 8,
+   "fetched": 8,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "SailPoint Technologies": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 1,
+   "seconds": 2.5,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": true
+  },
+  "Pfizer": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+   "down": null
+  },
+  "Skyhigh Networks": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs",
+   "down": null
+  },
+  "Enfusion": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://clearwateranalytics.wd1.myworkdayjobs.com/wday/cxs/clearwateranalytics/Clearwater_Analytics_Careers/jobs",
+   "down": null
+  },
+  "Alcon": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs",
+   "down": null
+  },
+  "QAD, Inc.": {
+   "ats": "smartrecruiters",
+   "open": 51,
+   "fetched": 51,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Telstra": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://telstra.wd3.myworkdayjobs.com/wday/cxs/telstra/Telstra_Careers/jobs",
+   "down": null
+  },
+  "Deutsche Bank": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
+   "down": null
+  },
+  "PTC": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
+   "down": null
+  },
+  "OnIT": {
+   "ats": "lever",
+   "open": 14,
+   "fetched": 14,
+   "seconds": 1.1,
+   "error": null,
+   "down": null
+  },
+  "Wolters Kluwer": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs",
+   "down": null
+  },
+  "Zillow": {
+   "ats": "workday",
+   "open": 53,
+   "fetched": 0,
+   "seconds": 5.1,
+   "error": null,
+   "down": null,
+   "listed": 53,
+   "country_filter": true
+  },
+  "Commonwealth Bank of Australia": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/commbank_careers/jobs",
+   "down": null
+  },
+  "Agilent Technologies India Pvt Ltd.": {
+   "ats": "workday",
+   "open": 66,
+   "fetched": 0,
+   "seconds": 6.6,
+   "error": null,
+   "down": null,
+   "listed": 66,
+   "country_filter": true
+  },
+  "Sarvam": {
+   "ats": "ashby",
+   "open": 47,
+   "fetched": 47,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  },
+  "Eurofins GSC IT DC": {
+   "ats": "smartrecruiters",
+   "open": 333,
+   "fetched": 333,
+   "seconds": 2.6,
+   "error": null,
+   "down": null
+  },
+  "Resideo": {
+   "ats": "oracle",
+   "open": 36,
+   "fetched": 0,
+   "seconds": 1.3,
+   "error": null,
+   "down": null
+  },
+  "Cloudera": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://cloudera.wd5.myworkdayjobs.com/wday/cxs/cloudera/External_Career/jobs",
+   "down": null
+  },
+  "General Mills": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs",
+   "down": null
+  },
+  "Morningstar": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs",
+   "down": null
+  },
+  "Genpact": {
+   "ats": "workday",
+   "open": 1476,
+   "fetched": 5,
+   "seconds": 105.3,
+   "error": null,
+   "down": null,
+   "listed": 1476,
+   "country_filter": true
+  },
+  "Trimble": {
+   "ats": "workday",
+   "open": 13,
+   "fetched": 0,
+   "seconds": 3.6,
+   "error": null,
+   "down": null,
+   "listed": 13,
+   "country_filter": true
+  },
+  "Increasingly": {
+   "ats": "smartrecruiters",
+   "open": 9,
+   "fetched": 9,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Abhibus": {
+   "ats": "smartrecruiters",
+   "open": 3,
+   "fetched": 3,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Bristlecone": {
+   "ats": "oracle",
+   "open": 120,
+   "fetched": 3,
+   "seconds": 5.7,
+   "error": null,
+   "down": null
+  },
+  "athenahealth": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://athenahealth.wd1.myworkdayjobs.com/wday/cxs/athenahealth/External/jobs",
+   "down": null
+  },
+  "Iron Mountain": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ironmountain.wd5.myworkdayjobs.com/wday/cxs/ironmountain/iron-mountain-jobs/jobs",
+   "down": null
+  },
+  "Chegg": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs",
+   "down": null
+  },
+  "American Express": {
+   "ats": "oracle",
+   "open": 306,
+   "fetched": 12,
+   "seconds": 10.3,
+   "error": null,
+   "down": null
+  },
+  "MUFG": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
+   "down": null
+  },
+  "icapital": {
+   "ats": "greenhouse",
+   "open": 213,
+   "fetched": 213,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Edwards Lifesciences": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/EdwardsCareers/jobs",
+   "down": null
+  },
+  "ABB": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs",
+   "down": null
+  },
+  "Availity India": {
+   "ats": "workday",
+   "open": 16,
+   "fetched": 0,
+   "seconds": 3.3,
+   "error": null,
+   "down": null,
+   "listed": 16,
+   "country_filter": true
+  },
+  "Siemens Healthineers": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs",
+   "down": null
+  },
+  "Caterpillar Inc": {
+   "ats": "workday",
+   "open": 81,
+   "fetched": 1,
+   "seconds": 12.0,
+   "error": null,
+   "down": null,
+   "listed": 81,
+   "country_filter": true
+  },
+  "endava": {
+   "ats": "smartrecruiters",
+   "open": 14,
+   "fetched": 14,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "LSEG (London Stock Exchange Group)": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
+   "down": null
+  },
+  "Welo Data": {
+   "ats": "lever",
+   "open": 419,
+   "fetched": 419,
+   "seconds": 0.6,
+   "error": null,
+   "down": null
+  },
+  "3M": {
+   "ats": "workday",
+   "open": 90,
+   "fetched": 0,
+   "seconds": 10.9,
+   "error": null,
+   "down": null,
+   "listed": 90,
+   "country_filter": true
+  },
+  "PDI Technologies": {
+   "ats": "lever",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 3.3,
+   "error": null,
+   "down": null
+  },
+  "Epicor Software": {
+   "ats": "workday",
+   "open": 2,
+   "fetched": 0,
+   "seconds": 3.0,
+   "error": null,
+   "down": null,
+   "listed": 2,
+   "country_filter": true
+  },
+  "Sift Stack, Inc.": {
+   "ats": "ashby",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Saviynt": {
+   "ats": "lever",
+   "open": 59,
+   "fetched": 59,
+   "seconds": 0.5,
+   "error": null,
+   "down": null
+  },
+  "Toppan Merrill": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 0,
+   "seconds": 8.0,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": true
+  },
+  "Sandvik": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/sandvik-jobs/jobs",
+   "down": null
+  },
+  "MKS": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://mksinst.wd1.myworkdayjobs.com/wday/cxs/mksinst/MKSCareersEMEA/jobs",
+   "down": null
+  },
+  "Logitech": {
+   "ats": "workday",
+   "open": 11,
+   "fetched": 0,
+   "seconds": 5.8,
+   "error": null,
+   "down": null,
+   "listed": 11,
+   "country_filter": true
+  },
+  "PwC": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
+   "down": null
+  },
+  "JLL": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs",
+   "down": null
+  },
+  "DBS Bank": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://dbs.wd3.myworkdayjobs.com/wday/cxs/dbs/DBS_Careers/jobs",
+   "down": null
+  },
+  "Kaplan": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 0,
+   "seconds": 11.3,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": true
+  },
+  "FloQast": {
+   "ats": "lever",
+   "open": 44,
+   "fetched": 44,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "RX": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ReedExhibitions/jobs",
+   "down": null
+  },
+  "The Nielsen Company": {
+   "ats": "smartrecruiters",
+   "open": 69,
+   "fetched": 69,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Northern Trust Corp.": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
+   "down": null
+  },
+  "Dozee": {
+   "ats": "lever",
+   "open": 39,
+   "fetched": 39,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "CSG": {
+   "ats": "workday",
+   "open": 16,
+   "fetched": 0,
+   "seconds": 1.4,
+   "error": null,
+   "down": null,
+   "listed": 16,
+   "country_filter": true
+  },
+  "LPL Financial": {
+   "ats": "workday",
+   "open": 75,
+   "fetched": 2,
+   "seconds": 13.9,
+   "error": null,
+   "down": null,
+   "listed": 75,
+   "country_filter": true
+  },
+  "KLA": {
+   "ats": "workday",
+   "open": 65,
+   "fetched": 0,
+   "seconds": 9.8,
+   "error": null,
+   "down": null,
+   "listed": 65,
+   "country_filter": true
+  },
+  "FCT": {
+   "ats": "workday",
+   "open": 17,
+   "fetched": 0,
+   "seconds": 4.2,
+   "error": null,
+   "down": null,
+   "listed": 17,
+   "country_filter": true
+  },
+  "Crux": {
+   "ats": "smartrecruiters",
+   "open": 10,
+   "fetched": 10,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Unisys": {
+   "ats": "workday",
+   "open": 76,
+   "fetched": 0,
+   "seconds": 5.9,
+   "error": null,
+   "down": null,
+   "listed": 76,
+   "country_filter": true
+  },
+  "Beta Simulation Solutions": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
+   "down": null
+  },
+  "CodeRabbit": {
+   "ats": "ashby",
+   "open": 58,
+   "fetched": 58,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Zebra Technologies": {
+   "ats": "workday",
+   "open": 46,
+   "fetched": 0,
+   "seconds": 7.4,
+   "error": null,
+   "down": null,
+   "listed": 46,
+   "country_filter": true
+  },
+  "Scientific Games": {
+   "ats": "workday",
+   "open": 3,
+   "fetched": 0,
+   "seconds": 4.0,
+   "error": null,
+   "down": null,
+   "listed": 3,
+   "country_filter": true
+  },
+  "Chubb Fire & Security": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://chubbfiresecurity.wd3.myworkdayjobs.com/wday/cxs/chubbfiresecurity/chubbfs/jobs",
+   "down": null
+  },
+  "Ares Management": {
+   "ats": "workday",
+   "open": 49,
+   "fetched": 5,
+   "seconds": 11.6,
+   "error": null,
+   "down": null,
+   "listed": 49,
+   "country_filter": true
+  },
+  "NCR Atleos": {
+   "ats": "workday",
+   "open": 25,
+   "fetched": 0,
+   "seconds": 5.5,
+   "error": null,
+   "down": null,
+   "listed": 25,
+   "country_filter": true
+  },
+  "Embitel Technologies": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs",
+   "down": null
+  },
+  "Forrester": {
+   "ats": "workday",
+   "open": 1,
+   "fetched": 0,
+   "seconds": 3.3,
+   "error": null,
+   "down": null,
+   "listed": 1,
+   "country_filter": true
+  },
+  "Jefferies LLC": {
+   "ats": "oracle",
+   "open": 168,
+   "fetched": 0,
+   "seconds": 2.2,
+   "error": null,
+   "down": null
+  },
+  "Conde Nast India": {
+   "ats": "workday",
+   "open": 11,
+   "fetched": 0,
+   "seconds": 2.2,
+   "error": null,
+   "down": null,
+   "listed": 11,
+   "country_filter": true
+  },
+  "Generac Captiva Pvt. Ltd.": {
+   "ats": "workday",
+   "open": 20,
+   "fetched": 0,
+   "seconds": 3.7,
+   "error": null,
+   "down": null,
+   "listed": 20,
+   "country_filter": true
+  },
+  "Blackstone": {
+   "ats": "workday",
+   "open": 18,
+   "fetched": 3,
+   "seconds": 7.5,
+   "error": null,
+   "down": null,
+   "listed": 18,
+   "country_filter": true
+  },
+  "Michelin": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
+   "down": null
+  },
+  "Movado": {
+   "ats": "workday",
+   "open": 6,
+   "fetched": 0,
+   "seconds": 2.7,
+   "error": null,
+   "down": null,
+   "listed": 6,
+   "country_filter": true
+  },
+  "TransUnion": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs",
+   "down": null
+  },
+  "Extreme Networks": {
+   "ats": "workday",
+   "open": 25,
+   "fetched": 0,
+   "seconds": 3.7,
+   "error": null,
+   "down": null,
+   "listed": 25,
+   "country_filter": true
+  },
+  "Solventum": {
+   "ats": "workday",
+   "open": 78,
+   "fetched": 0,
+   "seconds": 8.8,
+   "error": null,
+   "down": null,
+   "listed": 78,
+   "country_filter": true
+  },
+  "Trintech": {
+   "ats": "workday",
+   "open": 11,
+   "fetched": 1,
+   "seconds": 5.9,
+   "error": null,
+   "down": null,
+   "listed": 11,
+   "country_filter": true
+  },
+  "Comcast India Engineering Center I, LLP": {
+   "ats": "workday",
+   "open": 17,
+   "fetched": 0,
+   "seconds": 3.0,
+   "error": null,
+   "down": null,
+   "listed": 17,
+   "country_filter": true
+  },
+  "Uniphore": {
+   "ats": "workday",
+   "open": 6,
+   "fetched": 0,
+   "seconds": 2.8,
+   "error": null,
+   "down": null,
+   "listed": 6,
+   "country_filter": true
+  },
+  "Amadeus": {
+   "ats": "workday",
+   "open": 9,
+   "fetched": 0,
+   "seconds": 10.6,
+   "error": null,
+   "down": null,
+   "listed": 9,
+   "country_filter": true
+  },
+  "Lloyds Technology Centre": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/Lloyds_Technology_Centre/jobs",
+   "down": null
+  },
+  "Notified": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://equiniti.wd3.myworkdayjobs.com/wday/cxs/equiniti/Opportunities/jobs",
+   "down": null
+  },
+  "CUBE": {
+   "ats": "ashby",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  },
+  "Vendavo": {
+   "ats": "lever",
+   "open": 8,
+   "fetched": 8,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Conneqt": {
+   "ats": "oracle",
+   "open": 1968,
+   "fetched": 31,
+   "seconds": 28.6,
+   "error": null,
+   "down": null
+  },
+  "Bolna AI": {
+   "ats": "ashby",
+   "open": 11,
+   "fetched": 11,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  },
+  "Zendesk": {
+   "ats": "workday",
+   "open": 14,
+   "fetched": 0,
+   "seconds": 1.6,
+   "error": null,
+   "down": null,
+   "listed": 14,
+   "country_filter": true
+  },
+  "Kotak Securities Ltd": {
+   "ats": "oracle",
+   "open": 14660,
+   "fetched": 223,
+   "seconds": 213.8,
+   "error": null,
+   "down": null
+  },
+  "Wabtec": {
+   "ats": "smartrecruiters",
+   "open": 44,
+   "fetched": 44,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Rockwell Automation": {
+   "ats": "workday",
+   "open": 57,
+   "fetched": 0,
+   "seconds": 4.9,
+   "error": null,
+   "down": null,
+   "listed": 57,
+   "country_filter": true
+  },
+  "New Relic": {
+   "ats": "greenhouse",
+   "open": 34,
+   "fetched": 34,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Flex": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
+   "down": null
+  },
+  "Flexera": {
+   "ats": "workday",
+   "open": 2,
+   "fetched": 0,
+   "seconds": 2.4,
+   "error": null,
+   "down": null,
+   "listed": 2,
+   "country_filter": true
+  },
+  "Philips": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+   "down": null
+  },
+  "Ampd Energy": {
+   "ats": "lever",
+   "open": 9,
+   "fetched": 9,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Perceptive": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 0,
+   "seconds": 8.1,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": true
+  },
+  "ACI Worldwide": {
+   "ats": "oracle",
+   "open": 110,
+   "fetched": 0,
+   "seconds": 2.7,
+   "error": null,
+   "down": null
+  },
+  "S&P Global": {
+   "ats": "workday",
+   "open": 60,
+   "fetched": 0,
+   "seconds": 5.7,
+   "error": null,
+   "down": null,
+   "listed": 60,
+   "country_filter": true
+  },
+  "Medtronic": {
+   "ats": "workday",
+   "open": 65,
+   "fetched": 0,
+   "seconds": 7.1,
+   "error": null,
+   "down": null,
+   "listed": 65,
+   "country_filter": true
+  },
+  "Sinch": {
+   "ats": "oracle",
+   "open": 12,
+   "fetched": 0,
+   "seconds": 0.8,
+   "error": null,
+   "down": null
+  },
+  "SS&C": {
+   "ats": "workday",
+   "open": 87,
+   "fetched": 0,
+   "seconds": 14.0,
+   "error": null,
+   "down": null,
+   "listed": 87,
+   "country_filter": true
+  },
+  "Epiq": {
+   "ats": "workday",
+   "open": 11,
+   "fetched": 0,
+   "seconds": 3.0,
+   "error": null,
+   "down": null,
+   "listed": 11,
+   "country_filter": true
+  },
+  "Aristocrat": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://aristocrat.wd3.myworkdayjobs.com/wday/cxs/aristocrat/AristocratExternalCareersSite/jobs",
+   "down": null
+  },
+  "Nationwide Insurance": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://nationwide.wd1.myworkdayjobs.com/wday/cxs/nationwide/Nationwide_Career_India/jobs",
+   "down": null
+  },
+  "Provenir, Inc.": {
+   "ats": "ashby",
+   "open": 12,
+   "fetched": 12,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Weekday": {
+   "ats": "lever",
+   "open": 60,
+   "fetched": 60,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Emerson": {
+   "ats": "oracle",
+   "open": 1322,
+   "fetched": 10,
+   "seconds": 14.5,
+   "error": null,
+   "down": null
+  },
+  "Tvh India Private Ltd": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://tvh.wd3.myworkdayjobs.com/wday/cxs/tvh/JobsatTVH/jobs",
+   "down": null
+  },
+  "Ansira": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ansira.wd1.myworkdayjobs.com/wday/cxs/ansira/Ansira_Careers/jobs",
+   "down": null
+  },
+  "Syneos Health": {
+   "ats": "workday",
+   "open": 144,
+   "fetched": 1,
+   "seconds": 12.9,
+   "error": null,
+   "down": null,
+   "listed": 144,
+   "country_filter": true
+  },
+  "Tyson Foods Incorporated": {
+   "ats": "workday",
+   "open": 5,
+   "fetched": 0,
+   "seconds": 3.8,
+   "error": null,
+   "down": null,
+   "listed": 5,
+   "country_filter": true
+  },
+  "Sabre": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
+   "down": null
+  },
+  "BPM": {
+   "ats": "lever",
+   "open": 43,
+   "fetched": 43,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "NOV": {
+   "ats": "oracle",
+   "open": 703,
+   "fetched": 2,
+   "seconds": 3.3,
+   "error": null,
+   "down": null
+  },
+  "Q2ebanking": {
+   "ats": "workday",
+   "open": 26,
+   "fetched": 0,
+   "seconds": 4.8,
+   "error": null,
+   "down": null,
+   "listed": 26,
+   "country_filter": true
+  },
+  "Wisdom AI": {
+   "ats": "ashby",
+   "open": 21,
+   "fetched": 21,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Concentrix": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://cnx.wd1.myworkdayjobs.com/wday/cxs/cnx/external_global/jobs",
+   "down": null
+  },
+  "JOBBER": {
+   "ats": "ashby",
+   "open": 45,
+   "fetched": 45,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Vantiva": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://vantiva.wd103.myworkdayjobs.com/wday/cxs/vantiva/vantiva/jobs",
+   "down": null
+  },
+  "Calix": {
+   "ats": "workday",
+   "open": 2,
+   "fetched": 0,
+   "seconds": 9.2,
+   "error": null,
+   "down": null,
+   "listed": 2,
+   "country_filter": true
+  },
+  "NEC Software Solutions": {
+   "ats": "smartrecruiters",
+   "open": 38,
+   "fetched": 38,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Sutherland": {
+   "ats": "smartrecruiters",
+   "open": 71,
+   "fetched": 71,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Broadridge": {
+   "ats": "workday",
+   "open": 31,
+   "fetched": 0,
+   "seconds": 2.8,
+   "error": null,
+   "down": null,
+   "listed": 31,
+   "country_filter": true
+  },
+  "Baxter": {
+   "ats": "workday",
+   "open": 12,
+   "fetched": 0,
+   "seconds": 3.7,
+   "error": null,
+   "down": null,
+   "listed": 12,
+   "country_filter": true
+  },
+  "Model N": {
+   "ats": "lever",
+   "open": 10,
+   "fetched": 10,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Guidewire Software": {
+   "ats": "workday",
+   "open": 64,
+   "fetched": 0,
+   "seconds": 9.2,
+   "error": null,
+   "down": null,
+   "listed": 64,
+   "country_filter": true
+  },
+  "Marmon Holdings": {
+   "ats": "workday",
+   "open": 21,
+   "fetched": 0,
+   "seconds": 5.4,
+   "error": null,
+   "down": null,
+   "listed": 21,
+   "country_filter": true
+  },
+  "Genesys": {
+   "ats": "workday",
+   "open": 9,
+   "fetched": 0,
+   "seconds": 3.4,
+   "error": null,
+   "down": null,
+   "listed": 9,
+   "country_filter": true
+  },
+  "World Resources Institute": {
+   "ats": "workday",
+   "open": 5,
+   "fetched": 0,
+   "seconds": 3.0,
+   "error": null,
+   "down": null,
+   "listed": 5,
+   "country_filter": true
+  },
+  "Houlihan Lokey": {
+   "ats": "workday",
+   "open": 19,
+   "fetched": 0,
+   "seconds": 2.1,
+   "error": null,
+   "down": null,
+   "listed": 19,
+   "country_filter": false
+  },
+  "Brady Corporation": {
+   "ats": "smartrecruiters",
+   "open": 23,
+   "fetched": 23,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Netsmart Technologies": {
+   "ats": "workday",
+   "open": 7,
+   "fetched": 0,
+   "seconds": 3.3,
+   "error": null,
+   "down": null,
+   "listed": 7,
+   "country_filter": true
+  },
+  "NETomi": {
+   "ats": "lever",
+   "open": 19,
+   "fetched": 19,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Smiths Group": {
+   "ats": "smartrecruiters",
+   "open": 86,
+   "fetched": 86,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Fractal Analytics": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+   "down": null
+  },
+  "Accendra Health": {
+   "ats": "workday",
+   "open": 17,
+   "fetched": 0,
+   "seconds": 3.6,
+   "error": null,
+   "down": null,
+   "listed": 17,
+   "country_filter": true
+  },
+  "Meraki Labs": {
+   "ats": "ashby",
+   "open": 20,
+   "fetched": 20,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  },
+  "Vertex": {
+   "ats": "workday",
+   "open": 45,
+   "fetched": 0,
+   "seconds": 6.2,
+   "error": null,
+   "down": null,
+   "listed": 45,
+   "country_filter": true
+  },
+  "Clario": {
+   "ats": "workday",
+   "open": 0,
+   "fetched": 0,
+   "seconds": 1.9,
+   "error": null,
+   "down": null,
+   "listed": 0,
+   "country_filter": false
+  },
+  "Honeywell": {
+   "ats": "oracle",
+   "open": 1194,
+   "fetched": 13,
+   "seconds": 15.5,
+   "error": null,
+   "down": null
+  },
+  "SAP": {
+   "ats": "smartrecruiters",
+   "open": 81,
+   "fetched": 81,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Palo Alto Networks": {
+   "ats": "workday",
+   "open": 141,
+   "fetched": 1,
+   "seconds": 13.8,
+   "error": null,
+   "down": null,
+   "listed": 141,
+   "country_filter": true
+  },
+  "Expedia Group": {
+   "ats": "workday",
+   "open": 11,
+   "fetched": 0,
+   "seconds": 3.8,
+   "error": null,
+   "down": null,
+   "listed": 11,
+   "country_filter": true
+  },
+  "Applied Materials": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
+   "down": null
+  },
+  "Natwest Digitalx": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs",
+   "down": null
+  },
+  "SOAIS - Ardent ERP": {
+   "ats": "smartrecruiters",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Sparta Systems": {
+   "ats": "oracle",
+   "open": 1194,
+   "fetched": 13,
+   "seconds": 11.7,
+   "error": null,
+   "down": null
+  },
+  "Huron Consulting Group": {
+   "ats": "workday",
+   "open": 83,
+   "fetched": 0,
+   "seconds": 10.8,
+   "error": null,
+   "down": null,
+   "listed": 83,
+   "country_filter": true
+  },
+  "Health Catalyst": {
+   "ats": "workday",
+   "open": 2,
+   "fetched": 0,
+   "seconds": 3.2,
+   "error": null,
+   "down": null,
+   "listed": 2,
+   "country_filter": true
+  },
+  "Pitney Bowes": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://pitneybowes.wd1.myworkdayjobs.com/wday/cxs/pitneybowes/PBCareers/jobs",
+   "down": null
+  },
+  "KlearNow": {
+   "ats": "lever",
+   "open": 6,
+   "fetched": 6,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Plane Software, Inc.": {
+   "ats": "ashby",
+   "open": 37,
+   "fetched": 37,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  },
+  "Qlub": {
+   "ats": "ashby",
+   "open": 37,
+   "fetched": 37,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Brookfield Asset Management": {
+   "ats": "workday",
+   "open": 25,
+   "fetched": 2,
+   "seconds": 7.2,
+   "error": null,
+   "down": null,
+   "listed": 25,
+   "country_filter": true
+  },
+  "Finastra": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://finastra.wd3.myworkdayjobs.com/wday/cxs/finastra/FINC/jobs",
+   "down": null
+  },
+  "Vertiv": {
+   "ats": "oracle",
+   "open": 2411,
+   "fetched": 6,
+   "seconds": 5.4,
+   "error": null,
+   "down": null
+  },
+  "Xylem Water Solutions": {
+   "ats": "workday",
+   "open": 98,
+   "fetched": 0,
+   "seconds": 7.6,
+   "error": null,
+   "down": null,
+   "listed": 98,
+   "country_filter": true
+  },
+  "Regal Rexnord": {
+   "ats": "workday",
+   "open": 33,
+   "fetched": 0,
+   "seconds": 4.8,
+   "error": null,
+   "down": null,
+   "listed": 33,
+   "country_filter": true
+  },
+  "top.legal": {
+   "ats": "smartrecruiters",
+   "open": 1,
+   "fetched": 1,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "diconium group": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/diconium/jobs",
+   "down": null
+  },
+  "Ingram Micro": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs",
+   "down": null
+  },
+  "Fidelity International": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/jobs/jobs",
+   "down": null
+  },
+  "ShyftLabs": {
+   "ats": "lever",
+   "open": 23,
+   "fetched": 23,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Cytel Inc": {
+   "ats": "oracle",
+   "open": 18,
+   "fetched": 0,
+   "seconds": 0.9,
+   "error": null,
+   "down": null
+  },
+  "Teladoc Health": {
+   "ats": "workday",
+   "open": 18,
+   "fetched": 0,
+   "seconds": 3.0,
+   "error": null,
+   "down": null,
+   "listed": 18,
+   "country_filter": true
+  },
+  "Ryan, LLC": {
+   "ats": "workday",
+   "open": 10,
+   "fetched": 0,
+   "seconds": 4.5,
+   "error": null,
+   "down": null,
+   "listed": 10,
+   "country_filter": true
+  },
+  "RingCentral": {
+   "ats": "workday",
+   "open": 14,
+   "fetched": 0,
+   "seconds": 7.5,
+   "error": null,
+   "down": null,
+   "listed": 14,
+   "country_filter": true
+  },
+  "Nagarro": {
+   "ats": "smartrecruiters",
+   "open": 184,
+   "fetched": 184,
+   "seconds": 1.0,
+   "error": null,
+   "down": null
+  },
+  "Playpower Labs": {
+   "ats": "ashby",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "VIAVI Solutions": {
+   "ats": "workday",
+   "open": 19,
+   "fetched": 0,
+   "seconds": 1.7,
+   "error": null,
+   "down": null,
+   "listed": 19,
+   "country_filter": true
+  },
+  "Motorola Solutions": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
+   "down": null
+  },
+  "DDN": {
+   "ats": "ashby",
+   "open": 52,
+   "fetched": 52,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "OTIS": {
+   "ats": "workday",
+   "open": 60,
+   "fetched": 0,
+   "seconds": 5.1,
+   "error": null,
+   "down": null,
+   "listed": 60,
+   "country_filter": true
+  },
+  "Mobility Global": {
+   "ats": "workday",
+   "open": 24,
+   "fetched": 0,
+   "seconds": 5.5,
+   "error": null,
+   "down": null,
+   "listed": 24,
+   "country_filter": true
+  },
+  "SigFig": {
+   "ats": "lever",
+   "open": 3,
+   "fetched": 3,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Consertus": {
+   "ats": "workday",
+   "open": 71,
+   "fetched": 0,
+   "seconds": 6.5,
+   "error": null,
+   "down": null,
+   "listed": 71,
+   "country_filter": false
+  },
+  "LiveRamp": {
+   "ats": "ashby",
+   "open": 40,
+   "fetched": 40,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Semtech": {
+   "ats": "workday",
+   "open": 16,
+   "fetched": 0,
+   "seconds": 3.6,
+   "error": null,
+   "down": null,
+   "listed": 16,
+   "country_filter": true
+  },
+  "Trellint": {
+   "ats": "workday",
+   "open": 3,
+   "fetched": 0,
+   "seconds": 3.2,
+   "error": null,
+   "down": null,
+   "listed": 3,
+   "country_filter": true
+  },
+  "Insurity": {
+   "ats": "greenhouse",
+   "open": 29,
+   "fetched": 29,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Everbridge": {
+   "ats": "lever",
+   "open": 26,
+   "fetched": 26,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "Alteryx": {
+   "ats": "workday",
+   "open": 8,
+   "fetched": 0,
+   "seconds": 2.8,
+   "error": null,
+   "down": null,
+   "listed": 8,
+   "country_filter": true
+  },
+  "Guidewire": {
+   "ats": "workday",
+   "open": 64,
+   "fetched": 0,
+   "seconds": 6.0,
+   "error": null,
+   "down": null,
+   "listed": 64,
+   "country_filter": true
+  },
+  "Dun & Bradstreet": {
+   "ats": "lever",
+   "open": 82,
+   "fetched": 82,
+   "seconds": 0.3,
+   "error": null,
+   "down": null
+  },
+  "Techfaya Innovations Pvt Ltd": {
+   "ats": "smartrecruiters",
+   "open": 2,
+   "fetched": 2,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "Prudential Plc": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential/jobs",
+   "down": null
+  },
+  "Kohler Co.": {
+   "ats": "workday",
+   "open": 10,
+   "fetched": 0,
+   "seconds": 2.8,
+   "error": null,
+   "down": null,
+   "listed": 10,
+   "country_filter": true
+  },
+  "Invesco": {
+   "ats": "workday",
+   "open": 53,
+   "fetched": 0,
+   "seconds": 7.7,
+   "error": null,
+   "down": null,
+   "listed": 53,
+   "country_filter": true
+  },
+  "Refold AI": {
+   "ats": "ashby",
+   "open": 14,
+   "fetched": 14,
+   "seconds": 0.1,
+   "error": null,
+   "down": null
+  },
+  "KIDDE-DEUGRA Brandschutzsysteme GmbH": {
+   "ats": "workday",
+   "open": null,
+   "fetched": 0,
+   "seconds": 0,
+   "error": "HTTPError: 429 (Cloudflare challenge) for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs",
+   "down": null
+  },
+  "Check Point Software Technologies": {
+   "ats": "smartrecruiters",
+   "open": 17,
+   "fetched": 17,
+   "seconds": 0.2,
+   "error": null,
+   "down": null
+  },
+  "MillerKnoll": {
+   "ats": "workday",
+   "open": 24,
+   "fetched": 0,
+   "seconds": 3.3,
+   "error": null,
+   "down": null,
+   "listed": 24,
+   "country_filter": true
+  },
+  "Nirvana Insurance": {
+   "ats": "ashby",
+   "open": 8,
+   "fetched": 8,
+   "seconds": 0.0,
+   "error": null,
+   "down": null
+  }
+ },
+ "boards": {
+  "nagaraju": {
+   "counts": {
+    "jobspy-linkedin": 645,
+    "jobspy-naukri": 16,
+    "jobspy-indeed": 37
+   },
+   "errors": []
+  },
+  "jhansi": {
+   "counts": {
+    "jobspy-linkedin": 79,
+    "jobspy-naukri": 33,
+    "jobspy-indeed": 16
+   },
+   "errors": []
+  },
+  "linkedin_details": {
+   "wanted": 98,
+   "fetched": 97,
+   "with_apply_link": 0,
+   "errors": [
+    "linkedin job 4504708405: HTTPError: 404 Client Error: Not Found for url: https://www.linkedin.com/jobs/view/45047084",
+    "linkedin details: 18 responses were 429 (rate limited)"
+   ]
+  }
+ },
+ "problems": [
+  "NVIDIA (workday): HTTPError: 429 (Cloudflare challenge) for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+  "Mastercard (workday): HTTPError: 429 (Cloudflare challenge) for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+  "Target (workday): HTTPError: 429 (Cloudflare challenge) for https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs",
+  "Autodesk (workday): HTTPError: 429 (Cloudflare challenge) for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs",
+  "Workday (workday): HTTPError: 429 (Cloudflare challenge) for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+  "Visa (workday): HTTPError: 429 (Cloudflare challenge) for https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
+  "Newfold Digital (workday): HTTPError: 429 (Cloudflare challenge) for https://web.wd1.myworkdayjobs.com/wday/cxs/web/ExternalCareerSite/jobs",
+  "Aspen Technology (workday): HTTPError: 429 (Cloudflare challenge) for https://aspentech.wd5.myworkdayjobs.com/wday/cxs/aspentech/AspenTech/jobs",
+  "CrowdStrike (workday): HTTPError: 429 (Cloudflare challenge) for https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs",
+  "Levi Strauss & Co. (workday): HTTPError: 429 (Cloudflare challenge) for https://levistraussandco.wd5.myworkdayjobs.com/wday/cxs/levistraussandco/External/jobs",
+  "bp (workday): HTTPError: 429 (Cloudflare challenge) for https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpCareers/jobs",
+  "Coursera (greenhouse): HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coursera/jobs?content=true",
+  "Airbus (workday): HTTPError: 429 (Cloudflare challenge) for https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
+  "RELX (workday): HTTPError: 429 (Cloudflare challenge) for https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs",
+  "Arctic Wolf (workday): HTTPError: 429 (Cloudflare challenge) for https://arcticwolf.wd1.myworkdayjobs.com/wday/cxs/arcticwolf/External/jobs",
+  "Itron (workday): HTTPError: 429 (Cloudflare challenge) for https://itron.wd5.myworkdayjobs.com/wday/cxs/itron/Itron/jobs",
+  "SOTI (workday): HTTPError: 429 (Cloudflare challenge) for https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/Careers/jobs",
+  "Headout (greenhouse): HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutcareers/jobs?content=true",
+  "U.S. Bank (workday): HTTPError: 429 (Cloudflare challenge) for https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs",
+  "PUMA (workday): HTTPError: 429 (Cloudflare challenge) for https://puma.wd502.myworkdayjobs.com/wday/cxs/puma/Jobs_at_Puma/jobs",
+  "tiket.com (workday): HTTPError: 429 (Cloudflare challenge) for https://tiketdotcom.wd3.myworkdayjobs.com/wday/cxs/tiketdotcom/Tiket_Careers/jobs",
+  "Fox Corporation (workday): HTTPError: 429 (Cloudflare challenge) for https://fox.wd1.myworkdayjobs.com/wday/cxs/fox/Domestic/jobs",
+  "A.P. Moller - Maersk (workday): HTTPError: 429 (Cloudflare challenge) for https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+  "Nike (workday): HTTPError: 429 (Cloudflare challenge) for https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs",
+  "Citi (workday): HTTPError: 429 (Cloudflare challenge) for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+  "Nextpower (workday): HTTPError: 429 (Cloudflare challenge) for https://nextracker.wd5.myworkdayjobs.com/wday/cxs/nextracker/nextpower_careers/jobs",
+  "Barclays (workday): HTTPError: 429 (Cloudflare challenge) for https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+  "Blackbaud (workday): HTTPError: 429 (Cloudflare challenge) for https://blackbaud.wd1.myworkdayjobs.com/wday/cxs/blackbaud/ExternalCareers/jobs",
+  "Playlist (greenhouse): HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/playlist/jobs?content=true",
+  "Altera Corporation (workday): HTTPError: 429 (Cloudflare challenge) for https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
+  "Quantiphi Analytics Solutions (workday): HTTPError: 429 (Cloudflare challenge) for https://quantiphi.wd1.myworkdayjobs.com/wday/cxs/quantiphi/Careers_at_Quantiphi/jobs",
+  "Dentsu Webchutney (workday): HTTPError: 429 (Cloudflare challenge) for https://dentsuaegis.wd3.myworkdayjobs.com/wday/cxs/dentsuaegis/DAN_GLOBAL/jobs",
+  "Tsys Global Solutions (workday): HTTPError: 429 (Cloudflare challenge) for https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs",
+  "Incadea (workday): HTTPError: 429 (Cloudflare challenge) for https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/Incadea/jobs",
+  "Iqvia Biotech (workday): HTTPError: 429 (Cloudflare challenge) for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs",
+  "Vanguard (workday): HTTPError: 429 (Cloudflare challenge) for https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
+  "HP (workday): HTTPError: 429 (Cloudflare challenge) for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+  "Hewlett Packard Enterprise  (workday): HTTPError: 429 (Cloudflare challenge) for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+  "Circles (workday): HTTPError: 429 (Cloudflare challenge) for https://circles.wd103.myworkdayjobs.com/wday/cxs/circles/Circles/jobs",
+  "DXC Technology (workday): HTTPError: 429 (Cloudflare challenge) for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
+  "ZEISS Group (workday): HTTPError: 429 (Cloudflare challenge) for https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs",
+  "Hitachi Energy (workday): HTTPError: 429 (Cloudflare challenge) for https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
+  "State Street (workday): HTTPError: 429 (Cloudflare challenge) for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+  "Pfizer (workday): HTTPError: 429 (Cloudflare challenge) for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+  "Skyhigh Networks (workday): HTTPError: 429 (Cloudflare challenge) for https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs",
+  "Enfusion (workday): HTTPError: 429 (Cloudflare challenge) for https://clearwateranalytics.wd1.myworkdayjobs.com/wday/cxs/clearwateranalytics/Clearwater_Analytics_Careers/jobs",
+  "Alcon (workday): HTTPError: 429 (Cloudflare challenge) for https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs",
+  "Telstra (workday): HTTPError: 429 (Cloudflare challenge) for https://telstra.wd3.myworkdayjobs.com/wday/cxs/telstra/Telstra_Careers/jobs",
+  "Deutsche Bank (workday): HTTPError: 429 (Cloudflare challenge) for https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
+  "PTC (workday): HTTPError: 429 (Cloudflare challenge) for https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
+  "Wolters Kluwer (workday): HTTPError: 429 (Cloudflare challenge) for https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs",
+  "Commonwealth Bank of Australia (workday): HTTPError: 429 (Cloudflare challenge) for https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/commbank_careers/jobs",
+  "Cloudera (workday): HTTPError: 429 (Cloudflare challenge) for https://cloudera.wd5.myworkdayjobs.com/wday/cxs/cloudera/External_Career/jobs",
+  "General Mills (workday): HTTPError: 429 (Cloudflare challenge) for https://genmills.wd1.myworkdayjobs.com/wday/cxs/genmills/GMI_External_Careers/jobs",
+  "Morningstar (workday): HTTPError: 429 (Cloudflare challenge) for https://morningstar.wd5.myworkdayjobs.com/wday/cxs/morningstar/morningstar/jobs",
+  "athenahealth (workday): HTTPError: 429 (Cloudflare challenge) for https://athenahealth.wd1.myworkdayjobs.com/wday/cxs/athenahealth/External/jobs",
+  "Iron Mountain (workday): HTTPError: 429 (Cloudflare challenge) for https://ironmountain.wd5.myworkdayjobs.com/wday/cxs/ironmountain/iron-mountain-jobs/jobs",
+  "Chegg (workday): HTTPError: 422 Client Error: Unprocessable Entity for url: https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs",
+  "MUFG (workday): HTTPError: 429 (Cloudflare challenge) for https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
+  "Edwards Lifesciences (workday): HTTPError: 429 (Cloudflare challenge) for https://edwards.wd5.myworkdayjobs.com/wday/cxs/edwards/EdwardsCareers/jobs",
+  "ABB (workday): HTTPError: 429 (Cloudflare challenge) for https://abb.wd3.myworkdayjobs.com/wday/cxs/abb/External_Career_Page/jobs",
+  "Siemens Healthineers (workday): HTTPError: 429 (Cloudflare challenge) for https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs",
+  "LSEG (London Stock Exchange Group) (workday): HTTPError: 429 (Cloudflare challenge) for https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
+  "Sandvik (workday): HTTPError: 429 (Cloudflare challenge) for https://sandvik.wd3.myworkdayjobs.com/wday/cxs/sandvik/sandvik-jobs/jobs",
+  "MKS (workday): HTTPError: 429 (Cloudflare challenge) for https://mksinst.wd1.myworkdayjobs.com/wday/cxs/mksinst/MKSCareersEMEA/jobs",
+  "PwC (workday): HTTPError: 429 (Cloudflare challenge) for https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
+  "JLL (workday): HTTPError: 429 (Cloudflare challenge) for https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs",
+  "DBS Bank (workday): HTTPError: 429 (Cloudflare challenge) for https://dbs.wd3.myworkdayjobs.com/wday/cxs/dbs/DBS_Careers/jobs",
+  "RX (workday): HTTPError: 429 (Cloudflare challenge) for https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ReedExhibitions/jobs",
+  "Northern Trust Corp. (workday): HTTPError: 429 (Cloudflare challenge) for https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
+  "Beta Simulation Solutions (workday): HTTPError: 429 (Cloudflare challenge) for https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
+  "Chubb Fire & Security (workday): HTTPError: 429 (Cloudflare challenge) for https://chubbfiresecurity.wd3.myworkdayjobs.com/wday/cxs/chubbfiresecurity/chubbfs/jobs",
+  "Embitel Technologies (workday): HTTPError: 429 (Cloudflare challenge) for https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/Embitel_Technologies/jobs",
+  "Michelin (workday): HTTPError: 429 (Cloudflare challenge) for https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
+  "TransUnion (workday): HTTPError: 429 (Cloudflare challenge) for https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/jobs",
+  "Lloyds Technology Centre (workday): HTTPError: 429 (Cloudflare challenge) for https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/Lloyds_Technology_Centre/jobs",
+  "Notified (workday): HTTPError: 429 (Cloudflare challenge) for https://equiniti.wd3.myworkdayjobs.com/wday/cxs/equiniti/Opportunities/jobs",
+  "Flex (workday): HTTPError: 429 (Cloudflare challenge) for https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
+  "Philips (workday): HTTPError: 429 (Cloudflare challenge) for https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
+  "Aristocrat (workday): HTTPError: 429 (Cloudflare challenge) for https://aristocrat.wd3.myworkdayjobs.com/wday/cxs/aristocrat/AristocratExternalCareersSite/jobs",
+  "Nationwide Insurance (workday): HTTPError: 429 (Cloudflare challenge) for https://nationwide.wd1.myworkdayjobs.com/wday/cxs/nationwide/Nationwide_Career_India/jobs",
+  "Tvh India Private Ltd (workday): HTTPError: 429 (Cloudflare challenge) for https://tvh.wd3.myworkdayjobs.com/wday/cxs/tvh/JobsatTVH/jobs",
+  "Ansira (workday): HTTPError: 429 (Cloudflare challenge) for https://ansira.wd1.myworkdayjobs.com/wday/cxs/ansira/Ansira_Careers/jobs",
+  "Sabre (workday): HTTPError: 429 (Cloudflare challenge) for https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
+  "Concentrix (workday): HTTPError: 429 (Cloudflare challenge) for https://cnx.wd1.myworkdayjobs.com/wday/cxs/cnx/external_global/jobs",
+  "Vantiva (workday): HTTPError: 429 (Cloudflare challenge) for https://vantiva.wd103.myworkdayjobs.com/wday/cxs/vantiva/vantiva/jobs",
+  "Fractal Analytics (workday): HTTPError: 429 (Cloudflare challenge) for https://fractal.wd1.myworkdayjobs.com/wday/cxs/fractal/Careers/jobs",
+  "Applied Materials (workday): HTTPError: 429 (Cloudflare challenge) for https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
+  "Natwest Digitalx (workday): HTTPError: 429 (Cloudflare challenge) for https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs",
+  "Pitney Bowes (workday): HTTPError: 429 (Cloudflare challenge) for https://pitneybowes.wd1.myworkdayjobs.com/wday/cxs/pitneybowes/PBCareers/jobs",
+  "Finastra (workday): HTTPError: 429 (Cloudflare challenge) for https://finastra.wd3.myworkdayjobs.com/wday/cxs/finastra/FINC/jobs",
+  "diconium group (workday): HTTPError: 429 (Cloudflare challenge) for https://diconium.wd3.myworkdayjobs.com/wday/cxs/diconium/diconium/jobs",
+  "Ingram Micro (workday): HTTPError: 429 (Cloudflare challenge) for https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs",
+  "Fidelity International (workday): HTTPError: 429 (Cloudflare challenge) for https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/jobs/jobs",
+  "Motorola Solutions (workday): HTTPError: 429 (Cloudflare challenge) for https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
+  "Prudential Plc (workday): HTTPError: 429 (Cloudflare challenge) for https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential/jobs",
+  "KIDDE-DEUGRA Brandschutzsysteme GmbH (workday): HTTPError: 429 (Cloudflare challenge) for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs"
+ ],
+ "new_feeds_discovered": [],
+ "summary": {
+  "nagaraju": {
+   "kept": 92,
+   "added_now": 92,
+   "dropped": {
+    "title": 12915,
+    "location": 553,
+    "not-posted-today": 845,
+    "title-excluded": 618,
+    "posted-date-unknown": 2,
+    "duplicate": 217
+   },
+   "no_description": 2,
+   "new_companies": [
+    "ACV Auctions",
+    "ARDENS BUSINESS SOLUTIONS PRIVATE LIMITED",
+    "Abnormal AI",
+    "Airspan Networks",
+    "Alegeus",
+    "Algoleap Technologies",
+    "Anand Enterprises",
+    "Apollo.io",
+    "Arcadis",
+    "Archer",
+    "BNY",
+    "BlinkRx",
+    "Bridgestone Americas",
+    "CS FOR ALL",
+    "Cinchis Digital India Pvt Ltd",
+    "Clearwater Analytics",
+    "Code Buster",
+    "Concrete Software Solutions",
+    "Credit91",
+    "Criteo",
+    "D. E. Shaw India Private Limited",
+    "Design Tokri",
+    "DigitalOcean",
+    "Duruper",
+    "ETS",
+    "EXL",
+    "Eakomarine",
+    "Ekatraa.in",
+    "Envestnet",
+    "GE Vernova",
+    "Genex Technocrats",
+    "House Of Vacations",
+    "HumanitApp",
+    "Husky Technologies",
+    "Impactx digital media private limited",
+    "JioStar",
+    "JobSPhere",
+    "MG",
+    "MMT SOFTTECH",
+    "Mitratech",
+    "Mograsys technologies",
+    "Motive",
+    "Nationwide",
+    "PUMA Group",
+    "People Impact",
+    "Script Space Journals Private Limited",
+    "Skyflow",
+    "Talent Corner Hr Services",
+    "Talent to Opportunity",
+    "TalentRabbit",
+    "TeamViewer",
+    "Techostinger India Private Limited",
+    "Teradata",
+    "The Chemours Company",
+    "Trulend service pvt ltd",
+    "UST",
+    "Ultrafly Solutions private limited",
+    "Valuelabs",
+    "Vanguard India",
+    "Walmart Global Tech India",
+    "WorkGraph",
+    "Xander Continental LLP",
+    "YMinds.AI",
+    "Zelis",
+    "algoleap"
+   ]
+  },
+  "jhansi": {
+   "kept": 28,
+   "added_now": 28,
+   "dropped": {
+    "title": 14390,
+    "location": 44,
+    "not-posted-today": 155,
+    "title-excluded": 36,
+    "duplicate": 19
+   },
+   "no_description": 0,
+   "new_companies": [
+    "Conduent",
+    "Dataviv Media Network",
+    "Duruper",
+    "ETS",
+    "EngRadar",
+    "HyperEdge India",
+    "Idyaite Technology Solutions Private Limited",
+    "Infosys",
+    "Kissht",
+    "Kite",
+    "Krazytech",
+    "Kumaran Systems",
+    "Master Vastu Pvt. Ltd.",
+    "Neurabit Solution",
+    "Nexedge Capital",
+    "OneSpan",
+    "QO-BOX Private Limited",
+    "QuinStreet",
+    "Sr Primes Pune",
+    "Tarana Wireless",
+    "Teradata",
+    "WSP in India",
+    "WisdomAI",
+    "Zentora Technologies"
+   ]
+  }
+ },
+ "exit_reasons": [
+  "company feeds OK 307/404 is below 80%"
+ ]
+}
