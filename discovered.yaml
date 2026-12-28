@@ -1205,3 +1205,33 @@
   token: nirvana
   added: '2026-12-25'
   from_job: https://jobs.ashbyhq.com/nirvana/b67945a2-0ae6-499e-ab77-d95197ed1e49?utm_source=VaOGmOX8Ag
+- name: Kermagames
+  ats: greenhouse
+  token: kermagames
+  added: '2026-12-28'
+  from_job: https://job-boards.greenhouse.io/kermagames/jobs/4214100009
+- name: Vonage Business Communication
+  ats: greenhouse
+  token: vonage
+  added: '2026-12-28'
+  from_job: https://job-boards.greenhouse.io/vonage/jobs/8998525002
+- name: Warner Music Group
+  ats: lever
+  token: wmg
+  added: '2026-12-28'
+  from_job: https://jobs.lever.co/wmg/7703e9f7-78fe-4d68-817b-2635b0909459
+- name: PropertyGuru Group
+  ats: workday
+  url: https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru
+  added: '2026-12-28'
+  from_job: https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Bengaluru/Senior-Software-Engineer_JR101020-1
+- name: Medline Industries
+  ats: workday
+  url: https://medline.wd5.myworkdayjobs.com/Medline
+  added: '2026-12-28'
+  from_job: https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Developer-IT---Java-Full-Stack_R2625307-1
+- name: SEI Investments
+  ats: workday
+  url: https://seic.wd1.myworkdayjobs.com/SEI_Global_Services
+  added: '2026-12-28'
+  from_job: https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/IND-KOLKATA-FINOMIAL/QA-Engineer-II_R0039486
