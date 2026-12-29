@@ -1235,3 +1235,20 @@
   url: https://seic.wd1.myworkdayjobs.com/SEI_Global_Services
   added: '2026-12-28'
   from_job: https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/IND-KOLKATA-FINOMIAL/QA-Engineer-II_R0039486
+- name: Walmart
+  ats: workday
+  url: https://walmart.wd504.myworkdayjobs.com/WalmartExternal
+  added: '2026-12-29'
+  from_job: https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-II_R-2740575-1?locationCountry=c4f78be1a8f14da0ab49ce1162348a5e
+- name: Williams-Sonoma, Inc.
+  ats: oracle
+  url: https://ehac.fa.us6.oraclecloud.com
+  site: CX_1
+  added: '2026-12-29'
+  from_job: https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/18147
+- name: KPMG
+  ats: oracle
+  url: https://ejgk.fa.em2.oraclecloud.com
+  site: CX_3
+  added: '2026-12-29'
+  from_job: https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052204
