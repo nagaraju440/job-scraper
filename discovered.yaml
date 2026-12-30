@@ -1252,3 +1252,13 @@
   site: CX_3
   added: '2026-12-29'
   from_job: https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052204
+- name: OakNorth
+  ats: ashby
+  token: oaknorth
+  added: '2026-12-30'
+  from_job: https://jobs.ashbyhq.com/oaknorth/1a64147d-d1b1-4dce-8f7b-9129d7eefa1d
+- name: Inflection
+  ats: ashby
+  token: inflectionio
+  added: '2026-12-30'
+  from_job: https://jobs.ashbyhq.com/inflectionio/8fdb37d1-b172-4d8f-89d9-794e5e9949e1?utm_source=L9nkmmP6Bz
